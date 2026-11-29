@@ -141,3 +141,14 @@ Yayın öncesi: `cikti/zamanin-eczacisi-duyuru9.mp4` (2. sezon başlıyor duyuru
 **Başlık:** Son Reçete | Zamanın Eczacısı DİZİ FİNALİ
 **Açıklama:** Deniz kalıyor ve Lokman oluyor. Resim, mektup, mühür... Bütün sırlar tek anda birleşiyor. Bu yolculukta bizimle olduğunuz için teşekkürler! En sevdiğiniz bölümü yorumlara yazın ❤️
 #ZamanınEczacısı #animasyon #dizifinali #zamanyolculuğu #eczacı
+
+---
+
+## 3. SEZON (FİNAL) YAYIN PLANI (günde 2 bölüm)
+Yayın öncesi: `cikti/zamanin-eczacisi-ozet1.mp4` (1 dakikada özet, profilde sabitle)
+9. gün: Bölüm 17 + 18   → story-gun9.png, story-bolum17/18.png, akşam: story-bolum17/18-aksam.png
+10. gün: Bölüm 19 + 20  → story-gun10.png, story-bolum19/20.png, story-bolum19/20-aksam.png
+11. gün: Bölüm 21 + 22  → story-gun11.png, story-bolum21/22.png, story-bolum21/22-aksam.png
+12. gün: Bölüm 23 + 24  → story-gun12.png, story-final-bolum24.png, poster-bugun-bolum24.png (akış),
+          yayından sonra videolu story: `cikti/story-final-bolum24.mp4`
+2. sezon finali günü videolu story: `cikti/story-final-bolum16.mp4`

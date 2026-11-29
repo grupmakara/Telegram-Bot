@@ -13,6 +13,16 @@ AYAR = {
         rozet='1. SEZON FİNALİ', baslik='ŞİMDİ YAYINDA', alt='Bölüm 8 · İki Dünya',
         kesit=[(28.8, 3.6), (32.5, 2.75), (67.0, 3.6), (108.9, 6.6)],
         cikti='cikti/story-final-bolum8.mp4'),
+    'final16': dict(
+        video='cikti/zamanin-eczacisi-bolum16.mp4', afis='story/story-final-bolum16.png',
+        rozet='2. SEZON FİNALİ', baslik='ŞİMDİ YAYINDA', alt='Bölüm 16 · Eve Dönüş',
+        kesit=[(77.3, 3.0), (87.7, 3.6), (91.4, 4.4), (98.7, 4.1)],
+        cikti='cikti/story-final-bolum16.mp4'),
+    'final24': dict(
+        video='cikti/zamanin-eczacisi-bolum24.mp4', afis='story/story-final-bolum24.png',
+        rozet='DİZİ FİNALİ', baslik='ŞİMDİ YAYINDA', alt='Bölüm 24 · Son Reçete', giris_top=440,
+        kesit=[(20.9, 5.2), (68.4, 6.5), (75.0, 3.1), (102.7, 6.7)],
+        cikti='cikti/story-final-bolum24.mp4'),
 }
 CSS = f'''
 @font-face {{ font-family: Cinzel; font-weight: 700; src: url({FONT}/cinzel-latin.woff2); unicode-range: U+0000-00FF, U+2010-2027; }}
@@ -54,7 +64,7 @@ T = tempfile.mkdtemp(prefix='stv-')
 serit = f'<div class="serit"><span class="rozet">{a["rozet"]}</span><div class="canli"><i></i>{a["baslik"]}</div></div>'
 sayfalar = [
     (f'{T}/serit.html', f'{T}/serit.png', html(serit)),
-    (f'{T}/giris.html', f'{T}/giris.png', html(f'<div class="giris"><div>{a["baslik"]}</div></div>')),
+    (f'{T}/giris.html', f'{T}/giris.png', html(f'<div class="giris" style="top:{a.get("giris_top", 575)}px"><div>{a["baslik"]}</div></div>')),
     (f'{T}/kart.html', f'{T}/kart.png', html(f'<div class="kart"><span class="rozet">{a["rozet"]}</span><h1>ZAMANIN<br>ECZACISI</h1>'
                                              f'<h2>{a["alt"]}</h2><p>İzlemek için profile git</p><div class="ok">▲</div>'
                                              f'<p style="margin-top:40px;font-size:44px">❤ Beğen · ➕ Takip et</p></div>')),

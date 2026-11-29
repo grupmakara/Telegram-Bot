@@ -22,8 +22,16 @@ BOLUM = {
     14: ('Kırık Havan', 'Havan çatladı. İki dünya arasındaki ses kesiliyor!'),
     15: ('Doksan Dokuz', 'Bir can kaldı... Ve yüzüncü can babası olabilir!'),
     16: ('Eve Dönüş', 'Yüzüncü can, son geçit, iki veda. 2. Sezon Finali!'),
+    17: ('Yeni Yolcu', "Havan yeni birini seçti... ve onu 1565'e gönderdi!"),
+    18: ('1565', 'Telefon yok, ilaç yok. Tuz, şeker ve su yeter mi?'),
+    19: ('Ustanın Sırrı', 'Havan daha önce de birini seçti. O yolcu hiç dönmedi!'),
+    20: ('Kara Gemi', 'Limanda veba gemisi. Ve o uyarıyı kim yazacak?'),
+    21: ('İki Lokman', 'Kitaptaki resmi çizen eli Elif tanıdı!'),
+    22: ('Kırk Gün', 'Şehir kurtuldu. Ama Hızır Usta son sözlerini söylüyor...'),
+    23: ('Seçim', 'Havan son kez açılacak. Dönecek mi, kalacak mı?'),
+    24: ('Son Reçete', 'Bütün sırlar tek anda birleşiyor. DİZİ FİNALİ!'),
 }
-GUNLER = [(2, 3, 4), (3, 5, 6), (4, 7, 8), (5, 9, 10), (6, 11, 12), (7, 13, 14), (8, 15, 16)]  # 1. gün: Bölüm 1-2 (yayınlandı)
+GUNLER = [(2, 3, 4), (3, 5, 6), (4, 7, 8), (5, 9, 10), (6, 11, 12), (7, 13, 14), (8, 15, 16), (9, 17, 18), (10, 19, 20), (11, 21, 22), (12, 23, 24)]  # 1. gün: Bölüm 1-2 (yayınlandı)
 
 
 def tr_buyuk(t):
@@ -97,8 +105,9 @@ if len(sys.argv) > 2 and sys.argv[1] == 'aksam':
              f'<div class="cta">🔔 Bildirimleri aç, kaçırma!</div>')
     isler = [(f'{S}/story-bolum{e}-aksam.html', f'{S}/story-bolum{e}-aksam.png', sayfa(govde))]
 FINAL = {8: ('1. SEZON FİNALİ', 'İki Dünya', '1665', '2026', 'İki kız. İki yüzyıl. Tek havan.', 'Yüz cana 58 kaldı...'),
-         16: ('2. SEZON FİNALİ', 'Eve Dönüş', '1665', '2026', 'Yüzüncü can. Son geçit. İki veda.', 'Havan yeni birini bekliyor...')}
-HAVANLI = {16}  # karede zaten havan var, ikinci havan çizilmez
+         16: ('2. SEZON FİNALİ', 'Eve Dönüş', '1665', '2026', 'Yüzüncü can. Son geçit. İki veda.', 'Havan yeni birini bekliyor...'),
+         24: ('DİZİ FİNALİ', 'Son Reçete', '1565', '2026', 'Bir resim. Bir mektup. Bir mühür.', 'Bütün sırlar tek anda birleşiyor...')}
+HAVANLI = {16, 24}  # karede zaten havan var, ikinci havan çizilmez
 if len(sys.argv) > 2 and sys.argv[1] == 'final':
     import sanat
     e = int(sys.argv[2])
