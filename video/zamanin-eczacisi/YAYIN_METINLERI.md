@@ -121,3 +121,13 @@ Yayın öncesi: `cikti/zamanin-eczacisi-duyuru9.mp4` (2. sezon başlıyor duyuru
 **Başlık:** 1 Dakikada Zamanın Eczacısı | 2 Sezon, 1 Dakika
 **Açıklama:** Yeni misin? Elif iki sezonu 1 dakikada anlatıyor. Sonra 1. bölümden başla! ⏳💊 Final sezonu yayında.
 #ZamanınEczacısı #animasyon #özet #finalsezonu
+
+## Bölüm 21
+**Başlık:** Kitaptaki Resmi Kim Çizdi? | Zamanın Eczacısı 21. Bölüm
+**Açıklama:** Gerçek Lokman 2026'da kalmak istiyor... Ve Elif, kitaptaki resmi çizen eli tanıyor! Sizce Lokman 2026'da kalmalı mı? ✍️😮
+#ZamanınEczacısı #animasyon #finalsezonu #gizem #zamanyolculuğu
+
+## Bölüm 22
+**Başlık:** Ustanın Son Öğüdü | Zamanın Eczacısı 22. Bölüm
+**Açıklama:** Şehir vebadan kurtuldu. Ama Hızır Usta son sözlerini söylüyor: "Şifa bilgiyle başlar, merhametle tamamlanır." 🕯️💔
+#ZamanınEczacısı #animasyon #finalsezonu #duygusal #tarih

@@ -25,6 +25,8 @@ Ortak etiketler: #ZamanınEczacısı #animasyon #tarih
 | 18 | 1565 | 2:11 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum18.mp4` |
 | 19 | Ustanın Sırrı | 2:14 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum19.mp4` |
 | 20 | Kara Gemi | 2:17 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum20.mp4` |
+| 21 | İki Lokman | 2:02 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum21.mp4` |
+| 22 | Kırk Gün | 2:09 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum22.mp4` |
 | – | 1 dakikada Zamanın Eczacısı (özet) | 0:52 | Elif anlatıyor | `cikti/zamanin-eczacisi-ozet1.mp4` |
 
 ## Bölüm 1 · Yanlış Yüzyıl
@@ -106,5 +108,13 @@ Havan daha önce de bir yolcu seçmişti... ve o yolcu hiç dönmedi! Siz olsan�
 ## Bölüm 20 · Kara Gemi
 Limana veba gemisi yanaştı, Kadı karantinayı reddetti. Ve Elif korkunç bir gerçeği fark etti: o uyarıyı Deniz yazacak! 🚢📜
 #ZamanınEczacısı #animasyon #finalsezonu #veba #tarih
+
+## Bölüm 21 · İki Lokman
+Gerçek Lokman 2026'da kalmak istiyor... Ve Elif, kitaptaki resmi çizen eli tanıyor! ✍️😮
+#ZamanınEczacısı #animasyon #finalsezonu #gizem #zamanyolculuğu
+
+## Bölüm 22 · Kırk Gün
+Şehir vebadan kurtuldu. Ama Hızır Usta son öğüdünü veriyor: "Şifa bilgiyle başlar, merhametle tamamlanır." 🕯️💔
+#ZamanınEczacısı #animasyon #finalsezonu #duygusal #tarih
 
 1. ve 2. sezon tamamlandı; 3. (final) sezon yayında. Yayın başlıkları: `YAYIN_METINLERI.md`. Yayın planı ve story görselleri: `aciklamalar.txt`, `story/`.
