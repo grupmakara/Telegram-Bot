@@ -20,8 +20,17 @@ cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
 model = whisper.load_model('small')
 
 
+def sayi_yazi(s):
+    # Whisper sayıları rakamla yazar (1665'ten, 63); senaryoda yazıyla. Karşılaştırmadan önce yazıya çevir.
+    try:
+        from num2words import num2words
+    except ImportError:
+        return s
+    return re.sub(r'\d+', lambda m: ' ' + num2words(int(m.group()), lang='tr') + ' ', s)
+
+
 def norm(s):
-    s = s.lower().replace('â', 'a').replace('î', 'i').replace('û', 'u')
+    s = sayi_yazi(s).lower().replace('â', 'a').replace('î', 'i').replace('û', 'u')
     s = re.sub(r'[^a-zçğıöşü0-9 ]', ' ', s)
     return ' '.join(s.split())
 
