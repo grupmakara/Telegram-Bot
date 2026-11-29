@@ -23,6 +23,9 @@ Ortak etiketler: #ZamanınEczacısı #animasyon #tarih
 | 16 | Eve Dönüş (2. Sezon Finali) | 2:06 | VoxCPM2 + düzenli ses, beğen/takip sonu | `cikti/zamanin-eczacisi-bolum16.mp4` |
 | 17 | Yeni Yolcu (Final Sezonu) | 2:01 | VoxCPM2 + düzenli ses, ipucu kartı | `cikti/zamanin-eczacisi-bolum17.mp4` |
 | 18 | 1565 | 2:11 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum18.mp4` |
+| 19 | Ustanın Sırrı | 2:14 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum19.mp4` |
+| 20 | Kara Gemi | 2:17 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum20.mp4` |
+| – | 1 dakikada Zamanın Eczacısı (özet) | 0:52 | Elif anlatıyor | `cikti/zamanin-eczacisi-ozet1.mp4` |
 
 ## Bölüm 1 · Yanlış Yüzyıl
 Gece nöbetindeki eczacı Elif gizemli bir havana dokunur ve 1665 İstanbul'unda bir attarın kızı olarak uyanır. Ne ilaç var ne cihaz... ama bilgisi yanında. 💊⏳
@@ -95,5 +98,13 @@ Kemal Bey'in torunu Deniz havana inanmadı... ve 1565'te başka birinin bedenind
 ## Bölüm 18 · 1565
 Telefon yok, ilaç yok! Deniz, ishalden kuruyan bir çocuğu tuz, şeker ve suyla kurtarabilecek mi? 💧🧂
 #ZamanınEczacısı #animasyon #finalsezonu #sağlık #tarih
+
+## Bölüm 19 · Ustanın Sırrı
+Havan daha önce de bir yolcu seçmişti... ve o yolcu hiç dönmedi! Siz olsanız döner miydiniz, kalır mıydınız? 🧓🔥
+#ZamanınEczacısı #animasyon #finalsezonu #gizem #tarih
+
+## Bölüm 20 · Kara Gemi
+Limana veba gemisi yanaştı, Kadı karantinayı reddetti. Ve Elif korkunç bir gerçeği fark etti: o uyarıyı Deniz yazacak! 🚢📜
+#ZamanınEczacısı #animasyon #finalsezonu #veba #tarih
 
 1. ve 2. sezon tamamlandı; 3. (final) sezon yayında. Yayın başlıkları: `YAYIN_METINLERI.md`. Yayın planı ve story görselleri: `aciklamalar.txt`, `story/`.

@@ -106,3 +106,18 @@ Yayın öncesi: `cikti/zamanin-eczacisi-duyuru9.mp4` (2. sezon başlıyor duyuru
 **Başlık:** Tuz, Şeker ve Su ile Bir Çocuğu Kurtardı! | Zamanın Eczacısı 18. Bölüm
 **Açıklama:** Telefon yok, ilaç yok! Deniz 1565'te ishalden kuruyan bir çocuğu kurtarabilecek mi? 💧 Gerçek bilgi: İshalde sıvı kaybı tehlikelidir, çocuklarda mutlaka doktora başvurun.
 #ZamanınEczacısı #animasyon #finalsezonu #sağlık #tarih
+
+## Bölüm 19
+**Başlık:** O Yolcu Hiç Geri Dönmedi! | Zamanın Eczacısı 19. Bölüm
+**Açıklama:** Havan daha önce de bir yolcu seçmişti... ve o yolcu kalmayı seçti. Siz olsanız döner miydiniz, kalır mıydınız? Yorumlara yazın! 🧓🔥 Gerçek bilgi: Yanığa tereyağı sürmeyin; 20 dakika serin su.
+#ZamanınEczacısı #animasyon #finalsezonu #gizem #tarih
+
+## Bölüm 20
+**Başlık:** O Uyarıyı Kendisi mi Yazacak? | Zamanın Eczacısı 20. Bölüm
+**Açıklama:** Limana veba gemisi yanaştı, Kadı karantinayı reddetti. Ve Elif korkunç bir gerçeği fark etti... Sizce kitabı kim yazdı? 🚢📜
+#ZamanınEczacısı #animasyon #finalsezonu #veba #tarih
+
+## Özet videosu (profilde sabitle)
+**Başlık:** 1 Dakikada Zamanın Eczacısı | 2 Sezon, 1 Dakika
+**Açıklama:** Yeni misin? Elif iki sezonu 1 dakikada anlatıyor. Sonra 1. bölümden başla! ⏳💊 Final sezonu yayında.
+#ZamanınEczacısı #animasyon #özet #finalsezonu
