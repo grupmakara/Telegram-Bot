@@ -136,3 +136,12 @@ Her karaktere ayrı bir ElevenLabs sesi atanmıştır (`cast.json` → `elevenla
 - Lisans notu: XTTS-v2 model ağırlıkları Coqui Public Model License ile dağıtılır (ticari olmayan kullanım).
 
 **Kota:** Bir bölüm ElevenLabs'te yaklaşık 1.200 kredi harcıyor. Ücretsiz plan (aylık 10.000 kredi) yaklaşık 8 bölüme yetiyor. Günde 3 bölüm için ayda yaklaşık 110.000 kredi gerekir; bu da **Creator (100k)** ya da **Pro (500k)** plan demek.
+
+## Başlık ve açıklamalar (ayrı oturum)
+
+Bölüm başlıkları ve açıklamaları ayrı bir Claude oturumunda tutuluyor:
+"Bodrum Kattaki Adam – Başlık ve Açıklamalar" (`session_01U8Y5PM6oxfDHXChc3T5wUi`).
+Dosya: `cizgi_dizi/instagram/BASLIK_ACIKLAMA.md`, dal: `claude/aciklamalar`.
+Yeni bölüm eklendiğinde (ya da bir bölümün başlığı/konusu değiştiğinde) o oturuma
+bölüm numarası, JSON'daki "title" ve tek cümlelik konu/merak kancasıyla mesaj gönder;
+listeyi o oturum günceller.
