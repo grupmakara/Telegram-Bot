@@ -29,14 +29,15 @@ CSS = f'''
 body {{ width: 1080px; height: 1920px; overflow: hidden; background: transparent; }}
 .alt {{ position: absolute; left: 70px; right: 70px; bottom: 300px; text-align: center; font-family: Nunito; font-style: italic;
        font-weight: 800; font-size: 54px; line-height: 1.3; color: #fff; text-shadow: 0 3px 0 #000, 0 0 18px rgba(0,0,0,.9); }}
-.ust {{ position: absolute; top: 150px; left: 0; right: 0; text-align: center; }}
+.ust {{ position: absolute; top: 0; left: 0; right: 0; height: 640px; padding-top: 140px; text-align: center;
+        background: linear-gradient(180deg, rgba(18,11,7,.92) 0%, rgba(18,11,7,.75) 60%, rgba(18,11,7,0) 100%); }}
 .ust small {{ display: inline-block; background: #B2452E; color: #fff; font-family: Nunito; font-style: italic; font-weight: 800;
              font-size: 46px; padding: 12px 36px; border-radius: 40px; box-shadow: 0 6px 20px rgba(0,0,0,.5); }}
-.ust h1 {{ font-family: Cinzel; font-size: 96px; line-height: 1.05; color: #E8C987; margin-top: 24px;
+.ust h1 {{ font-family: Cinzel; font-style: normal; font-weight: 700; font-size: 96px; line-height: 1.05; color: #E8C987; margin-top: 24px;
           text-shadow: 0 6px 24px rgba(0,0,0,.9), 0 0 3px #000; }}
 .kart {{ position: absolute; inset: 0; background: radial-gradient(circle at 50% 45%, #3A2416, #120B07 70%); text-align: center;
         padding-top: 640px; font-family: Nunito; font-style: italic; font-weight: 800; color: #F4EBD8; }}
-.kart h1 {{ font-family: Cinzel; font-size: 92px; color: #E8C987; line-height: 1.05; }}
+.kart h1 {{ font-family: Cinzel; font-style: normal; font-weight: 700; font-size: 92px; color: #E8C987; line-height: 1.05; }}
 .kart .r {{ display: inline-block; background: #B2452E; color: #fff; font-size: 50px; padding: 14px 40px; border-radius: 44px; margin-bottom: 50px; }}
 .kart p {{ font-size: 50px; margin-top: 50px; line-height: 1.35; }}
 '''
