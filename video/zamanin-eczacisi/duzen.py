@@ -15,7 +15,7 @@ import sys
 
 # 1. sezon VoxCPM2 ölçümlerinden karakterlerin olağan hızı (hece/sn)
 HIZ = {'ayse': 5.2, 'ayseg': 4.9, 'hekim': 5.1, 'huseyin': 4.9, 'kadi': 4.6, 'yusuf': 5.3,
-       'riza': 5.2, 'denizci': 4.7, 'fatma': 5.0, 'zehra': 5.0, 'leyla': 4.4, 'mehmet': 4.6, 'subasi': 4.8, 'kemal': 4.8}
+       'riza': 5.2, 'denizci': 4.7, 'fatma': 5.0, 'zehra': 5.0, 'leyla': 4.4, 'mehmet': 4.6, 'subasi': 4.8, 'kemal': 4.8, 'deniz': 5.3, 'lokman': 5.0, 'hizir': 4.4}
 UNLU = set('aeıioöuüâîû')
 SESSIZLIK = ('silenceremove=start_periods=1:start_threshold=-45dB,'
              'silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-42dB:stop_silence=0.45,'
