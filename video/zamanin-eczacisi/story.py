@@ -112,11 +112,35 @@ if len(sys.argv) > 2 and sys.argv[1] == 'final':
 <div class="merak">{slogan}<br><span style="color:#E8C987">{merak}</span></div></div>
 <div class="cta">▲ İzlemek için profile git</div>'''
     isler = [(f'{S}/story-final-bolum{e}.html', f'{S}/story-final-bolum{e}.png', sayfa(govde))]
+YUKSEKLIK = 1920
+if len(sys.argv) > 2 and sys.argv[1] == 'bugun':
+    # Akış (feed) posteri 1080x1350: 'BUGÜN' + sezon finali
+    e = int(sys.argv[2])
+    rozet, baslik, y1, y2, slogan, merak = FINAL[e]
+    YUKSEKLIK = 1350
+    govde = f'''
+<div style="position:absolute;left:0;top:0;width:1080px;height:1350px;overflow:hidden;background:#120B07">
+<div style="position:absolute;inset:0;clip-path:polygon(0 0,62% 0,38% 100%,0 100%);background:url(file://{S}/kare/final{e}_sol.png) 30% 42%/cover;filter:sepia(.35) saturate(1.1)"></div>
+<div style="position:absolute;inset:0;clip-path:polygon(62% 0,100% 0,100% 100%,38% 100%);background:url(file://{S}/kare/final{e}_sag.png) 60% 42%/cover;filter:saturate(.9) hue-rotate(-8deg)"></div>
+<svg style="position:absolute;inset:0" width="1080" height="1350"><line x1="670" y1="0" x2="410" y2="1350" stroke="#FFD36A" stroke-width="9"/><line x1="670" y1="0" x2="410" y2="1350" stroke="#FFF3C4" stroke-width="3"/></svg>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,11,7,.93) 0%,rgba(18,11,7,.45) 24%,rgba(18,11,7,0) 40%,rgba(18,11,7,0) 50%,rgba(18,11,7,.8) 68%,rgba(18,11,7,.97) 84%)"></div>
+<div style="position:absolute;top:60px;left:0;right:0;text-align:center;font-family:Cinzel;font-size:58px;color:#E8C987;letter-spacing:.05em;text-shadow:0 4px 18px rgba(0,0,0,.8)">ZAMANIN ECZACISI</div>
+<div style="position:absolute;top:150px;left:0;right:0;text-align:center"><span class="rozet" style="font-size:44px;padding:12px 38px">{rozet}</span></div>
+<div style="position:absolute;top:250px;left:56px;font-family:Cinzel;font-size:52px;color:#F3E3B5;text-shadow:0 4px 16px #000">{y1}</div>
+<div style="position:absolute;top:250px;right:56px;font-family:Cinzel;font-size:52px;color:#DDF3F3;text-shadow:0 4px 16px #000">{y2}</div>
+<div style="position:absolute;left:40px;right:40px;bottom:70px;text-align:center">
+  <div style="font-family:Nunito;font-style:italic;font-weight:800;font-size:54px;color:#FFD36A;letter-spacing:.12em;text-shadow:0 0 30px rgba(255,211,106,.5)">BUGÜN YAYINDA</div>
+  <div class="baslik" style="font-size:104px;margin-top:6px">{tr_buyuk(baslik)}</div>
+  <div style="font-family:Cinzel;font-size:40px;color:#E8C987;letter-spacing:.15em;margin-top:6px">BÖLÜM {e}</div>
+  <div class="cizgi" style="margin:24px auto"></div>
+  <div class="merak" style="font-size:40px">{slogan}</div>
+</div></div>'''
+    isler = [(f'{S}/poster-bugun-bolum{e}.html', f'{S}/poster-bugun-bolum{e}.png', sayfa(govde))]
 for html, _, icerik in isler:
     open(html, 'w').write(icerik)
 js = f'''const {{ chromium }} = require('playwright');
 (async () => {{ const b = await chromium.launch(); const p = await b.newPage({{ viewport: {{ width: 1080, height: 1920 }}, deviceScaleFactor: 1 }});
-for (const [h, o] of {json.dumps([(h, o) for h, o, _ in isler])}) {{ await p.goto('file://' + h); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300); await p.screenshot({{ path: o }}); }}
+for (const [h, o, y] of {json.dumps([(h, o, YUKSEKLIK) for h, o, _ in isler])}) {{ await p.goto('file://' + h); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300); await p.screenshot({{ path: o, clip: {{ x: 0, y: 0, width: 1080, height: y }} }}); }}
 await b.close(); }})();'''
 open(f'{S}/cek.js', 'w').write(js)
 subprocess.run(['node', f'{S}/cek.js'], check=True)
