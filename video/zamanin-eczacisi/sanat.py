@@ -485,10 +485,12 @@ def pharmacy_front(p):
   <rect x="-10" y="1270" width="1100" height="40" fill="#F4F7F7" stroke="{OUTLINE}" stroke-width="4"/>
   <text x="540" y="1530" text-anchor="middle" font-family="Nunito" font-style="italic" font-weight="800" font-size="110" fill="#E9F4F2" letter-spacing="8">ECZANE</text>
   <!-- monitör -->
+  <!-- monitör sol kenarda: tezgâh arkasındaki karakterlerin yüzünü kapatmasın -->
+  <g transform="translate(-150,40) scale(0.85)">
   <rect x="120" y="1080" width="280" height="180" rx="10" fill="#1F2B2E" stroke="{OUTLINE}" stroke-width="4"/>
   <rect x="136" y="1096" width="248" height="148" rx="4" fill="#3A8FB0"/>
   {path('M 156,1130 L 330,1130 M 156,1160 L 300,1160 M 156,1190 L 340,1190', stroke='#BFE6F2', sw=8)}
-  <rect x="236" y="1258" width="48" height="14" fill="#1F2B2E"/>
+  <rect x="236" y="1258" width="48" height="14" fill="#1F2B2E"/></g>
   <!-- reçeteler -->
   <rect x="430" y="1232" width="120" height="44" fill="#FFFFFF" stroke="#7D8A8A" stroke-width="2" transform="rotate(-6 490 1254)"/>
   {stone_mortar(840, 1200, 0.42, p)}'''
