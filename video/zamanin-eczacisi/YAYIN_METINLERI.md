@@ -94,3 +94,15 @@ Yayın öncesi: `cikti/zamanin-eczacisi-duyuru9.mp4` (2. sezon başlıyor duyuru
 6. gün: Bölüm 11 + 12  → story-gun6.png, story-bolum11/12.png, story-bolum11/12-aksam.png
 7. gün: Bölüm 13 + 14  → story-gun7.png, story-bolum13/14.png, story-bolum13/14-aksam.png
 8. gün: Bölüm 15 + 16  → story-gun8.png, story-bolum15/16.png, story-final-bolum16.png (2. Sezon Finali)
+
+---
+
+## Bölüm 17 · FİNAL SEZONU başlıyor
+**Başlık:** 1565'te Başka Birinin Bedeninde Uyandı! | Zamanın Eczacısı 17. Bölüm
+**Açıklama:** Kemal Bey'in torunu Deniz havana inanmadı... ve 1565'te başka birinin bedeninde uyandı! Adı: Lokman. ⏳🌀 Sizce Lokman kim? Yorumlara yazın!
+#ZamanınEczacısı #animasyon #finalsezonu #zamanyolculuğu #tarih
+
+## Bölüm 18
+**Başlık:** Tuz, Şeker ve Su ile Bir Çocuğu Kurtardı! | Zamanın Eczacısı 18. Bölüm
+**Açıklama:** Telefon yok, ilaç yok! Deniz 1565'te ishalden kuruyan bir çocuğu kurtarabilecek mi? 💧 Gerçek bilgi: İshalde sıvı kaybı tehlikelidir, çocuklarda mutlaka doktora başvurun.
+#ZamanınEczacısı #animasyon #finalsezonu #sağlık #tarih

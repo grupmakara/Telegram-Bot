@@ -21,6 +21,8 @@ Ortak etiketler: #ZamanınEczacısı #animasyon #tarih
 | 14 | Kırık Havan | 2:03 | VoxCPM2 + düzenli ses, beğen/takip sonu | `cikti/zamanin-eczacisi-bolum14.mp4` |
 | 15 | Doksan Dokuz | 2:02 | VoxCPM2 + düzenli ses, beğen/takip sonu | `cikti/zamanin-eczacisi-bolum15.mp4` |
 | 16 | Eve Dönüş (2. Sezon Finali) | 2:06 | VoxCPM2 + düzenli ses, beğen/takip sonu | `cikti/zamanin-eczacisi-bolum16.mp4` |
+| 17 | Yeni Yolcu (Final Sezonu) | 2:01 | VoxCPM2 + düzenli ses, ipucu kartı | `cikti/zamanin-eczacisi-bolum17.mp4` |
+| 18 | 1565 | 2:11 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum18.mp4` |
 
 ## Bölüm 1 · Yanlış Yüzyıl
 Gece nöbetindeki eczacı Elif gizemli bir havana dokunur ve 1665 İstanbul'unda bir attarın kızı olarak uyanır. Ne ilaç var ne cihaz... ama bilgisi yanında. 💊⏳
@@ -86,4 +88,12 @@ Sayaç doksan dokuzda ve havan son kez açılacak... Ama yüzüncü can, Elif'in
 Yüzüncü can, son geçit, iki veda. Lokman Efendi'nin sırrı çözülüyor... ve havan yeni birini bekliyor! 🌕🏠
 #ZamanınEczacısı #animasyon #2sezonfinali #sezonfinali #zamanyolculuğu
 
-1. ve 2. sezon tamamlandı. Yayın başlıkları: `YAYIN_METINLERI.md`. Yayın planı ve story görselleri: `aciklamalar.txt`, `story/`.
+## Bölüm 17 · Yeni Yolcu (Final Sezonu)
+Kemal Bey'in torunu Deniz havana inanmadı... ve 1565'te başka birinin bedeninde uyandı! Adı: Lokman. ⏳🌀
+#ZamanınEczacısı #animasyon #finalsezonu #zamanyolculuğu #tarih
+
+## Bölüm 18 · 1565
+Telefon yok, ilaç yok! Deniz, ishalden kuruyan bir çocuğu tuz, şeker ve suyla kurtarabilecek mi? 💧🧂
+#ZamanınEczacısı #animasyon #finalsezonu #sağlık #tarih
+
+1. ve 2. sezon tamamlandı; 3. (final) sezon yayında. Yayın başlıkları: `YAYIN_METINLERI.md`. Yayın planı ve story görselleri: `aciklamalar.txt`, `story/`.
