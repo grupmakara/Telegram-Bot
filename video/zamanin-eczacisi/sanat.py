@@ -144,6 +144,10 @@ MEN = {
     'yusuf': ('#5E7A3A', '#E3D9C0', '#6E4B2F', '#C9A55A', '#E0AE88', 'none'),
     # 2026: eczane sahibi Kemal Bey (beyaz önlük, mavi gömlek, gözlük)
     'kemal': ('#F3F6F6', '#8FB3C9', '#3F7F7A', '#2E5F5A', '#D9A47E', 'mustache_gray'),
+    # 3. sezon
+    'deniz': ('#F3F6F6', '#35506E', '#F3F6F6', '#DDE3E3', '#E2B08A', 'none'),      # 2026: beyaz önlük, lacivert tişört
+    'lokman': ('#8A5A2E', '#E8DCC0', '#3F6B3F', '#C9A55A', '#DDA57C', 'none'),      # 1565: genç çırak
+    'hizir': ('#5A4636', '#CFC3A8', '#7A2E2E', '#C9A55A', '#D2A07A', 'white'),       # 1565: yaşlı usta
 }
 
 
@@ -193,6 +197,15 @@ def huseyin(p, brow='neutral', arm=0, variant='huseyin'):
                + '<g fill="rgba(220,235,240,.25)" stroke="#2A2422" stroke-width="4">'
                + '<rect x="-52" y="-798" width="42" height="32" rx="10"/><rect x="10" y="-798" width="42" height="32" rx="10"/></g>'
                + path('M -10,-784 L 10,-784', stroke='#2A2422', sw=4))
+    elif variant == 'deniz':
+        # dağınık koyu saç
+        hat = path('M -72,-792 C -80,-870 -36,-900 4,-896 C 50,-900 82,-866 72,-790 C 66,-826 52,-846 30,-848 L 40,-870 L 10,-850 L 0,-876 L -16,-850 L -40,-864 L -36,-842 C -56,-836 -66,-818 -72,-792 Z', fill='#2A2018', stroke=OUTLINE, sw=3)
+    elif variant == 'lokman':
+        hat = (path('M -70,-834 C -74,-890 70,-890 70,-834 Z', fill='#E8DCC0', stroke=OUTLINE, sw=3)
+               + path('M -74,-834 Q 0,-852 74,-834 L 74,-818 Q 0,-836 -74,-818 Z', fill='#3F6B3F', stroke=OUTLINE, sw=2.5))
+    elif variant == 'hizir':
+        hat = (path('M -90,-838 C -96,-930 -44,-962 0,-960 C 44,-962 96,-930 90,-838 C 70,-820 -70,-820 -90,-838 Z', fill='#E9E2D0', stroke=OUTLINE, sw=3)
+               + path('M -84,-870 Q 0,-896 84,-870 M -88,-848 Q 0,-872 88,-848', stroke='#C9BFA6', sw=3.5))
     elif variant == 'subasi':
         hat = (path('M -66,-836 C -70,-940 -30,-1010 20,-1000 C 60,-990 72,-930 66,-836 Z', fill='#A33A2E', stroke=OUTLINE, sw=3)
                + '<rect x="-74" y="-860" width="148" height="34" rx="6" fill="#D7B25A" stroke="' + OUTLINE + '" stroke-width="3"/>'
@@ -209,7 +222,7 @@ def huseyin(p, brow='neutral', arm=0, variant='huseyin'):
   {ell(38, -12, 34, 14, '#C8952E', f'stroke="{OUTLINE}" stroke-width="3"')}
   {path('M -102,-640 Q -60,-664 0,-662 Q 60,-664 102,-640 L 138,-22 L -138,-22 Z', fill=coat, stroke=OUTLINE, sw=3)}
   {path('M -38,-656 L 38,-656 L 52,-22 L -52,-22 Z', fill=inner, stroke=OUTLINE, sw=3)}
-  {''.join(f'<circle cx="0" cy="{-600 + i * 38}" r="5" fill="#D7B25A" stroke="{OUTLINE}" stroke-width="1.5"/>' for i in range(5))}
+  {'' if variant in ('kemal', 'deniz') else ''.join(f'<circle cx="0" cy="{-600 + i * 38}" r="5" fill="#D7B25A" stroke="{OUTLINE}" stroke-width="1.5"/>' for i in range(5))}
   {path('M -70,-380 L -88,-30 M 70,-380 L 88,-30', stroke='rgba(0,0,0,.25)', sw=4)}
   <rect x="-112" y="-440" width="224" height="40" rx="8" fill="{sash}" stroke="{OUTLINE}" stroke-width="3"/>
   {path('M -112,-428 L 112,-428 M -112,-413 L 112,-413', stroke=sash2, sw=3)}
