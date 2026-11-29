@@ -85,3 +85,12 @@ Kopyalayıp yapıştırmaya hazır. Başlık 70 karakterin altında; açıklama 
 **Başlık:** Eve Dönüş! | Zamanın Eczacısı 2. Sezon Finali
 **Açıklama:** Yüzüncü can, son geçit, iki veda. Lokman Efendi'nin sırrı çözülüyor... ve havan yeni birini bekliyor! 🌕🏠
 #ZamanınEczacısı #animasyon #2sezonfinali #sezonfinali #zamanyolculuğu
+
+---
+
+## 2. SEZON YAYIN PLANI (günde 2 bölüm)
+Yayın öncesi: `cikti/zamanin-eczacisi-duyuru9.mp4` (2. sezon başlıyor duyurusu)
+5. gün: Bölüm 9 + 10   → story-gun5.png, story-bolum9/10.png, akşam: story-bolum9/10-aksam.png
+6. gün: Bölüm 11 + 12  → story-gun6.png, story-bolum11/12.png, story-bolum11/12-aksam.png
+7. gün: Bölüm 13 + 14  → story-gun7.png, story-bolum13/14.png, story-bolum13/14-aksam.png
+8. gün: Bölüm 15 + 16  → story-gun8.png, story-bolum15/16.png, story-final-bolum16.png (2. Sezon Finali)

@@ -14,8 +14,16 @@ BOLUM = {
     6: ('Çeşmenin Sırrı', 'Yüz yıllık çeşme mahalleyi hasta ediyor olabilir mi?'),
     7: ("Hekim'in Kızı", 'En büyük düşmanı, gece yarısı kapısını çalıyor.'),
     8: ('İki Dünya', "Havandan gelen ses... Gerçek Ayşe 2026'da!"),
+    9: ('Şifahane', 'Hekim kan almak istiyor. Elif başka bir yol biliyor!'),
+    10: ("Kemal Bey'in Şüphesi", 'Eczanede kimse yok... ve Kemal Bey yere yığıldı!'),
+    11: ('Mühürlü Mektup', 'Havanın dibinde bir mühür. Kadı Efendi onu tanıyor!'),
+    12: ('Eski Kitap', 'Yüzyıllık kitabın son sayfasında tanıdık bir yüz...'),
+    13: ('Veba Söylentisi', 'Limana veba gemisi geldi. Ve kalabalık Elif\'i suçluyor!'),
+    14: ('Kırık Havan', 'Havan çatladı. İki dünya arasındaki ses kesiliyor!'),
+    15: ('Doksan Dokuz', 'Bir can kaldı... Ve yüzüncü can babası olabilir!'),
+    16: ('Eve Dönüş', 'Yüzüncü can, son geçit, iki veda. 2. Sezon Finali!'),
 }
-GUNLER = [(2, 3, 4), (3, 5, 6), (4, 7, 8)]  # 1. gün: Bölüm 1-2 (yayınlandı)
+GUNLER = [(2, 3, 4), (3, 5, 6), (4, 7, 8), (5, 9, 10), (6, 11, 12), (7, 13, 14), (8, 15, 16)]  # 1. gün: Bölüm 1-2 (yayınlandı)
 
 
 def tr_buyuk(t):
