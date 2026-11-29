@@ -271,7 +271,7 @@ def build(ep_name):
                        f'<span id="{sid}-takip" style="{btn};background:#B2452E;color:#fff">'
                        f'<span id="{sid}-t1">+ Takip Et</span><span id="{sid}-t2" style="display:none">✓ Takip Ediliyor</span>'
                        f'{halka.format(id=sid + "-h2")}</span></div>'
-                       f'<div id="{sid}-not" class="small" style="margin-top:34px;opacity:0">Yeni bölümleri kaçırmamak için takipte kal!</div>')
+                       f'<div id="{sid}-not" class="small" style="margin-top:34px;opacity:0">{getattr(ep, "CTA_NOT", "Yeni bölümleri kaçırmamak için takipte kal!")}</div>')
             card(sid, st, du, f'<div class="small">{ep.END[0]}</div><div class="title sm">ZAMANIN ECZACISI</div><div class="small">{ep.END[1]}</div>{cta}',
                  fade_in=0.8, fade_out=0)
             if cta:

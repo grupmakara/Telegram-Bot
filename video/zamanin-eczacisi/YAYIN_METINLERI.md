@@ -131,3 +131,13 @@ Yayın öncesi: `cikti/zamanin-eczacisi-duyuru9.mp4` (2. sezon başlıyor duyuru
 **Başlık:** Ustanın Son Öğüdü | Zamanın Eczacısı 22. Bölüm
 **Açıklama:** Şehir vebadan kurtuldu. Ama Hızır Usta son sözlerini söylüyor: "Şifa bilgiyle başlar, merhametle tamamlanır." 🕯️💔
 #ZamanınEczacısı #animasyon #finalsezonu #duygusal #tarih
+
+## Bölüm 23
+**Başlık:** Dönerse Her Şey Silinecek! | Zamanın Eczacısı 23. Bölüm
+**Açıklama:** Havan son kez açılacak. Deniz fark ediyor: Dönerse kitap hiç yazılmayacak ve yüz can hiç kurtulmayacak... Siz olsanız ne seçerdiniz? ⚖️🌕
+#ZamanınEczacısı #animasyon #finalsezonu #seçim #zamanyolculuğu
+
+## Bölüm 24 · DİZİ FİNALİ
+**Başlık:** Son Reçete | Zamanın Eczacısı DİZİ FİNALİ
+**Açıklama:** Deniz kalıyor ve Lokman oluyor. Resim, mektup, mühür... Bütün sırlar tek anda birleşiyor. Bu yolculukta bizimle olduğunuz için teşekkürler! En sevdiğiniz bölümü yorumlara yazın ❤️
+#ZamanınEczacısı #animasyon #dizifinali #zamanyolculuğu #eczacı

@@ -5,6 +5,7 @@ HOOK = ('Son dolunay...', 'Ve Deniz <b>kararını verdi.</b>')
 END = ('Dizi Finali', 'Bu yolculukta bizimle olduğunuz için teşekkürler ❤')
 HOOK_CUT = ('l1', 'Ben', 'h0', 'from')
 CTA = True
+CTA_NOT = 'Yeni hikâyeler için takipte kal!'
 LINES = {
     'h0': ('b24_h0.wav', 'lokman', 'Ben kalıyorum.', 1.4),
     'l1': ('b24_l1.wav', 'lokman', 'Elif abla, dedeme söyle. Ben kalıyorum.', 2.8, 0.6, 'whispering, calm, determined'),

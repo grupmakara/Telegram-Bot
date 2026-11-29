@@ -27,6 +27,8 @@ Ortak etiketler: #ZamanınEczacısı #animasyon #tarih
 | 20 | Kara Gemi | 2:17 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum20.mp4` |
 | 21 | İki Lokman | 2:02 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum21.mp4` |
 | 22 | Kırk Gün | 2:09 | VoxCPM2 + düzenli ses, ipucu + sağlık kartı | `cikti/zamanin-eczacisi-bolum22.mp4` |
+| 23 | Seçim | 2:05 | VoxCPM2 + düzenli ses, ipucu kartı | `cikti/zamanin-eczacisi-bolum23.mp4` |
+| 24 | Son Reçete (DİZİ FİNALİ) | 2:03 | VoxCPM2 + düzenli ses | `cikti/zamanin-eczacisi-bolum24.mp4` |
 | – | 1 dakikada Zamanın Eczacısı (özet) | 0:52 | Elif anlatıyor | `cikti/zamanin-eczacisi-ozet1.mp4` |
 
 ## Bölüm 1 · Yanlış Yüzyıl
@@ -117,4 +119,12 @@ Gerçek Lokman 2026'da kalmak istiyor... Ve Elif, kitaptaki resmi çizen eli tan
 Şehir vebadan kurtuldu. Ama Hızır Usta son öğüdünü veriyor: "Şifa bilgiyle başlar, merhametle tamamlanır." 🕯️💔
 #ZamanınEczacısı #animasyon #finalsezonu #duygusal #tarih
 
-1. ve 2. sezon tamamlandı; 3. (final) sezon yayında. Yayın başlıkları: `YAYIN_METINLERI.md`. Yayın planı ve story görselleri: `aciklamalar.txt`, `story/`.
+## Bölüm 23 · Seçim
+Havan son kez açılacak. Deniz fark ediyor: Dönerse kitap hiç yazılmayacak... Siz olsanız ne seçerdiniz? ⚖️🌕
+#ZamanınEczacısı #animasyon #finalsezonu #seçim #zamanyolculuğu
+
+## Bölüm 24 · Son Reçete (DİZİ FİNALİ)
+Deniz kalıyor ve Lokman oluyor. Resim, mektup, mühür... Bütün sırlar tek bir anda birleşiyor. Zamanın Eczacısı'nın final bölümü. ❤️
+#ZamanınEczacısı #animasyon #dizifinali #sezonfinali #zamanyolculuğu
+
+Dizi tamamlandı: 3 sezon, 24 bölüm. Yayın başlıkları: `YAYIN_METINLERI.md`. Yayın planı ve story görselleri: `aciklamalar.txt`, `story/`.
