@@ -1,0 +1,37 @@
+[
+ {
+  "t": 0.0,
+  "zaman": "0:00",
+  "baslik": "Giriş"
+ },
+ {
+  "t": 5.0,
+  "zaman": "0:05",
+  "baslik": "Bölüm 1 · Frekans"
+ },
+ {
+  "t": 73.01,
+  "zaman": "1:13",
+  "baslik": "Bölüm 2 · Daire 7"
+ },
+ {
+  "t": 152.53,
+  "zaman": "2:32",
+  "baslik": "Bölüm 3 · Babamın Adı"
+ },
+ {
+  "t": 234.64,
+  "zaman": "3:54",
+  "baslik": "Bölüm 4 · 103.17"
+ },
+ {
+  "t": 320.04,
+  "zaman": "5:20",
+  "baslik": "Bölüm 5 · Son Frekans"
+ },
+ {
+  "t": 401.92,
+  "zaman": "6:41",
+  "baslik": "Kapanış"
+ }
+]

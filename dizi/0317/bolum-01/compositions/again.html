@@ -1,0 +1,107 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    .led .on { fill: #ff2d1e; }
+    .led .off { fill: #2a0705; }
+    .clockbody { position: absolute; left: 50px; width: 980px; height: 600px; border-radius: 46px;
+      background: linear-gradient(180deg, #2a2a2c 0%, #121214 9%, #0b0b0c 100%);
+      box-shadow: 0 40px 60px rgba(0,0,0,.55), inset 0 2px 0 rgba(255,255,255,.12); }
+    .clockglass { position: absolute; left: 40px; top: 60px; right: 40px; bottom: 120px; border-radius: 22px;
+      background: radial-gradient(ellipse at 50% 40%, #24070a, #120304 70%);
+      box-shadow: inset 0 0 0 3px #050505, inset 0 30px 40px rgba(255,255,255,.035);
+      display: flex; align-items: center; justify-content: center; }
+    .clockfoot { position: absolute; left: 0; right: 0; bottom: 36px; height: 40px; display: flex; justify-content: center; gap: 26px; }
+    .clockfoot i { display: block; width: 70px; height: 22px; border-radius: 11px; background: #1d1d1f; box-shadow: inset 0 2px 0 rgba(255,255,255,.08); }
+
+    .tube { position: absolute; bottom: 0; width: 132px; height: 330px; border-radius: 66px 66px 14px 14px;
+      background: linear-gradient(90deg, rgba(255,255,255,.06), rgba(210,222,230,.20) 30%, rgba(255,255,255,.05) 60%, rgba(210,222,230,.14));
+      box-shadow: inset 0 0 0 3px rgba(225,235,240,.32); }
+    .tube .getter { position: absolute; left: 14px; right: 14px; top: 10px; height: 56px; border-radius: 52px 52px 8px 8px;
+      background: linear-gradient(180deg, #d9d9d6, #6d6e70 60%, rgba(80,80,82,.0)); opacity: .85; }
+    .tube .plate { position: absolute; left: 34px; right: 34px; top: 92px; height: 170px; border-radius: 6px;
+      background: linear-gradient(90deg, #2a2b2d, #4a4b4e 50%, #2a2b2d); }
+    .tube .fil { position: absolute; left: 62px; width: 8px; top: 110px; height: 150px; border-radius: 4px; background: #3a3634; }
+    .tube .heat { position: absolute; inset: 0; border-radius: inherit; opacity: 0;
+      background: radial-gradient(ellipse at 50% 58%, rgba(255,150,60,.55), rgba(255,120,40,.12) 45%, transparent 70%); }
+    .tube .fil-hot { position: absolute; left: 62px; width: 8px; top: 110px; height: 150px; border-radius: 4px; background: #ffb060; opacity: 0; }
+    .tube .pins { position: absolute; left: 20px; right: 20px; bottom: -26px; height: 26px; background: #1b1b1c; border-radius: 0 0 8px 8px; }
+    .chassis { position: absolute; left: 90px; width: 900px; height: 360px; border-radius: 10px;
+      background: linear-gradient(180deg, #8a8d90 0%, #5d6064 18%, #45484c 100%);
+      box-shadow: 0 30px 50px rgba(0,0,0,.6), inset 0 2px 0 rgba(255,255,255,.35); }
+    .chassis .screw { position: absolute; width: 26px; height: 26px; border-radius: 50%;
+      background: radial-gradient(circle at 40% 35%, #d6d6d6, #6a6a6a 70%); }
+    .chassis .xfmr { position: absolute; right: 70px; top: 60px; width: 180px; height: 200px; border-radius: 8px;
+      background: repeating-linear-gradient(180deg, #2c2c2e 0 6px, #3a3a3c 6px 12px); }
+    .tuberow { position: absolute; left: 150px; width: 640px; height: 330px; }
+
+    #ag-a-wall { background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.05), transparent 60%),repeating-radial-gradient(circle at 17% 33%, rgba(0,0,0,.035) 0 2px, transparent 2px 7px),linear-gradient(180deg, #17120f, #0f0b09); }
+    #ag-a-blinds { position:absolute; right:-120px; top:120px; width:820px; height:900px;
+      background: repeating-linear-gradient(-18deg, rgba(150,165,190,.07) 0 46px, transparent 46px 104px); }
+    #ag-a-table { position:absolute; left:0; right:0; top:1180px; bottom:0; background:repeating-linear-gradient(91deg, rgba(0,0,0,.20) 0 2px, transparent 2px 19px),repeating-linear-gradient(89deg, rgba(255,214,160,.06) 0 1px, transparent 1px 47px),repeating-linear-gradient(90.5deg, rgba(0,0,0,.12) 0 9px, transparent 9px 83px),linear-gradient(180deg, #55331c 0%, #432714 55%, #351e0f 100%); box-shadow: inset 0 14px 18px rgba(0,0,0,.5); }
+    #ag-b-bench { background:repeating-linear-gradient(91deg, rgba(0,0,0,.20) 0 2px, transparent 2px 19px),repeating-linear-gradient(89deg, rgba(255,214,160,.06) 0 1px, transparent 1px 47px),repeating-linear-gradient(90.5deg, rgba(0,0,0,.12) 0 9px, transparent 9px 83px),linear-gradient(180deg, #55331c 0%, #432714 55%, #351e0f 100%); filter: brightness(.38); }
+    #ag-b-dark { position:absolute; inset:0; background: radial-gradient(ellipse at 45% 40%, transparent 30%, rgba(0,0,0,.6) 85%); }
+
+  </style>
+  <div id="root" data-composition-id="again" data-width="1080" data-height="1920">
+
+    <div id="ag-a" class="shot clip" data-start="0" data-duration="3.7">
+      <div id="ag-a-cam" class="full">
+        <div id="ag-a-wall" class="full"></div><div id="ag-a-blinds"></div><div id="ag-a-table"></div>
+        
+      <div class="clockbody" style="top:580px">
+        <div class="clockglass"><div id="ag-led"><svg class="led" viewBox="-20 -10 924 320" width="924" height="320"><g transform="skewX(-6) translate(18 0)"><g id="ag-d0"><polygon class="on" points="22.0,17.0 39.0,0.0 131.0,0.0 148.0,17.0 131.0,34.0 39.0,34.0"/><polygon class="off" points="22.0,150.0 39.0,133.0 131.0,133.0 148.0,150.0 131.0,167.0 39.0,167.0"/><polygon class="on" points="22.0,283.0 39.0,266.0 131.0,266.0 148.0,283.0 131.0,300.0 39.0,300.0"/><polygon class="on" points="17.0,22.0 34.0,39.0 34.0,111.0 17.0,128.0 0.0,111.0 0.0,39.0"/><polygon class="on" points="153.0,22.0 170.0,39.0 170.0,111.0 153.0,128.0 136.0,111.0 136.0,39.0"/><polygon class="on" points="17.0,172.0 34.0,189.0 34.0,261.0 17.0,278.0 0.0,261.0 0.0,189.0"/><polygon class="on" points="153.0,172.0 170.0,189.0 170.0,261.0 153.0,278.0 136.0,261.0 136.0,189.0"/></g><g id="ag-d1"><polygon class="on" points="228.0,17.0 245.0,0.0 337.0,0.0 354.0,17.0 337.0,34.0 245.0,34.0"/><polygon class="on" points="228.0,150.0 245.0,133.0 337.0,133.0 354.0,150.0 337.0,167.0 245.0,167.0"/><polygon class="on" points="228.0,283.0 245.0,266.0 337.0,266.0 354.0,283.0 337.0,300.0 245.0,300.0"/><polygon class="off" points="223.0,22.0 240.0,39.0 240.0,111.0 223.0,128.0 206.0,111.0 206.0,39.0"/><polygon class="on" points="359.0,22.0 376.0,39.0 376.0,111.0 359.0,128.0 342.0,111.0 342.0,39.0"/><polygon class="off" points="223.0,172.0 240.0,189.0 240.0,261.0 223.0,278.0 206.0,261.0 206.0,189.0"/><polygon class="on" points="359.0,172.0 376.0,189.0 376.0,261.0 359.0,278.0 342.0,261.0 342.0,189.0"/></g><g id="ag-colon" class="led-colon"><rect x="427.0" y="84.00000000000001" width="30" height="30" rx="4" class="on"/><rect x="427.0" y="198.0" width="30" height="30" rx="4" class="on"/></g><g id="ag-d2"><polygon class="off" points="530.0,17.0 547.0,0.0 639.0,0.0 656.0,17.0 639.0,34.0 547.0,34.0"/><polygon class="off" points="530.0,150.0 547.0,133.0 639.0,133.0 656.0,150.0 639.0,167.0 547.0,167.0"/><polygon class="off" points="530.0,283.0 547.0,266.0 639.0,266.0 656.0,283.0 639.0,300.0 547.0,300.0"/><polygon class="off" points="525.0,22.0 542.0,39.0 542.0,111.0 525.0,128.0 508.0,111.0 508.0,39.0"/><polygon class="on" points="661.0,22.0 678.0,39.0 678.0,111.0 661.0,128.0 644.0,111.0 644.0,39.0"/><polygon class="off" points="525.0,172.0 542.0,189.0 542.0,261.0 525.0,278.0 508.0,261.0 508.0,189.0"/><polygon class="on" points="661.0,172.0 678.0,189.0 678.0,261.0 661.0,278.0 644.0,261.0 644.0,189.0"/></g><g id="ag-d3"><polygon class="on" points="736.0,17.0 753.0,0.0 845.0,0.0 862.0,17.0 845.0,34.0 753.0,34.0"/><polygon class="off" points="736.0,150.0 753.0,133.0 845.0,133.0 862.0,150.0 845.0,167.0 753.0,167.0"/><polygon class="off" points="736.0,283.0 753.0,266.0 845.0,266.0 862.0,283.0 845.0,300.0 753.0,300.0"/><polygon class="off" points="731.0,22.0 748.0,39.0 748.0,111.0 731.0,128.0 714.0,111.0 714.0,39.0"/><polygon class="on" points="867.0,22.0 884.0,39.0 884.0,111.0 867.0,128.0 850.0,111.0 850.0,39.0"/><polygon class="off" points="731.0,172.0 748.0,189.0 748.0,261.0 731.0,278.0 714.0,261.0 714.0,189.0"/><polygon class="on" points="867.0,172.0 884.0,189.0 884.0,261.0 867.0,278.0 850.0,261.0 850.0,189.0"/></g></g></svg></div></div>
+        <div class="clockfoot"><i></i><i></i><i></i></div>
+      </div>
+      </div>
+    </div>
+    <div id="ag-b" class="shot clip" data-start="3.7" data-duration="2.96">
+      <div id="ag-b-cam" class="full">
+        <div id="ag-b-bench" class="full"></div>
+        
+        <div class="tuberow" style="top:470px"><div class="tube" id="ag-t0" style="left:0px"><div class="getter"></div><div class="plate"></div><div class="fil"></div><div class="fil-hot" id="ag-f0"></div><div class="heat" id="ag-h0"></div><div class="pins"></div></div><div class="tube" id="ag-t1" style="left:170px"><div class="getter"></div><div class="plate"></div><div class="fil"></div><div class="fil-hot" id="ag-f1"></div><div class="heat" id="ag-h1"></div><div class="pins"></div></div><div class="tube" id="ag-t2" style="left:340px"><div class="getter"></div><div class="plate"></div><div class="fil"></div><div class="fil-hot" id="ag-f2"></div><div class="heat" id="ag-h2"></div><div class="pins"></div></div><div class="tube" id="ag-t3" style="left:510px"><div class="getter"></div><div class="plate"></div><div class="fil"></div><div class="fil-hot" id="ag-f3"></div><div class="heat" id="ag-h3"></div><div class="pins"></div></div></div>
+        <div class="chassis" style="top:826px">
+          <div class="screw" style="left:30px;top:30px"></div><div class="screw" style="right:30px;top:30px"></div>
+          <div class="screw" style="left:30px;bottom:30px"></div><div class="screw" style="right:30px;bottom:30px"></div>
+          <div class="xfmr"></div>
+        </div>
+        <div id="ag-b-dark"></div>
+      </div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#ag-a-cam", { scale: 1.04 }, { scale: 1.16, duration: 3.7, ease: "sine.inOut", transformOrigin: "50% 48%" }, 0);
+      tl.set("#ag-colon", { opacity: 0.12 }, 0.50);
+      tl.set("#ag-colon", { opacity: 1 }, 1.00);
+      tl.set("#ag-colon", { opacity: 0.12 }, 1.50);
+      tl.set("#ag-colon", { opacity: 1 }, 2.00);
+      tl.set("#ag-colon", { opacity: 0.12 }, 2.50);
+      tl.set("#ag-colon", { opacity: 1 }, 3.00);
+      tl.set("#ag-colon", { opacity: 0.12 }, 3.50);
+      tl.fromTo("#ag-b-cam", { scale: 1.06 }, { scale: 1.0, duration: 2.96, ease: "sine.out", transformOrigin: "50% 45%" }, 3.7);
+      tl.fromTo("#ag-f0", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 4.85);
+      tl.fromTo("#ag-h0", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 4.85);
+      tl.fromTo("#ag-f1", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 5.15);
+      tl.fromTo("#ag-h1", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 5.15);
+      tl.fromTo("#ag-f2", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 5.45);
+      tl.fromTo("#ag-h2", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 5.45);
+      tl.fromTo("#ag-f3", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 5.75);
+      tl.fromTo("#ag-h3", { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power1.out" }, 5.75);
+      tl.set({}, {}, 6.66);
+      window.__timelines["again"] = tl;
+    })();
+  </script>
+</template>

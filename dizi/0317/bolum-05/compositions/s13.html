@@ -1,0 +1,45 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s13-wall { background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.03) 0 18px, transparent 19px) 0 0 / 110px 110px,linear-gradient(180deg,#2a2e25,#1b1e18); }
+    #s13-light { position:absolute; left:560px; top:300px; width:420px; height:640px; background: linear-gradient(180deg, rgba(200,205,220,0.3), rgba(200,205,220,0.10)); transform: skewY(-12deg); }
+    #s13-floor { position:absolute; left:0; right:0; top:1380px; bottom:0; background: linear-gradient(180deg,#141210,#0a0908); }
+
+  </style>
+  <div id="root" data-composition-id="s13" data-width="1080" data-height="1920">
+
+    <div id="s13-cam" class="full">
+      <div id="s13-wall" class="full"></div><div id="s13-light"></div><div id="s13-floor"></div>
+      <svg class="full" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0"><g fill="#0b0a09"><ellipse cx="170" cy="640" rx="38.5" ry="47.300000000000004"/><path d="M 148.0 678.5 L 192.0 678.5 L 197.5 704.9 C 252.5 710.4, 280.0 739.0, 286.6 783.0 L 296.5 860.0 L 43.499999999999986 860.0 L 53.39999999999999 783.0 C 59.999999999999986 739.0, 87.5 710.4, 142.5 704.9 Z"/></g><g id="s13-p0-eyes" opacity="0"><circle cx="160.1" cy="641.1" r="2.75" fill="#d8d2c2"/><circle cx="179.9" cy="641.1" r="2.75" fill="#d8d2c2"/></g><g fill="#0b0a09"><ellipse cx="420" cy="620" rx="38.5" ry="47.300000000000004"/><path d="M 398.0 658.5 L 442.0 658.5 L 447.5 684.9 C 502.5 690.4, 530.0 719.0, 536.6 763.0 L 546.5 840.0 L 293.5 840.0 L 303.4 763.0 C 310.0 719.0, 337.5 690.4, 392.5 684.9 Z"/></g><g id="s13-p1-eyes" opacity="0"><circle cx="410.1" cy="621.1" r="2.75" fill="#d8d2c2"/><circle cx="429.9" cy="621.1" r="2.75" fill="#d8d2c2"/></g><g fill="#0b0a09"><ellipse cx="660" cy="620" rx="38.5" ry="47.300000000000004"/><path d="M 638.0 658.5 L 682.0 658.5 L 687.5 684.9 C 742.5 690.4, 770.0 719.0, 776.6 763.0 L 786.5 840.0 L 533.5 840.0 L 543.4 763.0 C 550.0 719.0, 577.5 690.4, 632.5 684.9 Z"/></g><g id="s13-p2-eyes" opacity="0"><circle cx="650.1" cy="621.1" r="2.75" fill="#d8d2c2"/><circle cx="669.9" cy="621.1" r="2.75" fill="#d8d2c2"/></g><g fill="#0b0a09"><ellipse cx="910" cy="640" rx="38.5" ry="47.300000000000004"/><path d="M 888.0 678.5 L 932.0 678.5 L 937.5 704.9 C 992.5 710.4, 1020.0 739.0, 1026.6 783.0 L 1036.5 860.0 L 783.5 860.0 L 793.4 783.0 C 800.0 739.0, 827.5 710.4, 882.5 704.9 Z"/></g><g id="s13-p3-eyes" opacity="0"><circle cx="900.1" cy="641.1" r="2.75" fill="#d8d2c2"/><circle cx="919.9" cy="641.1" r="2.75" fill="#d8d2c2"/></g><g fill="#0b0a09"><ellipse cx="300" cy="980" rx="50.4" ry="61.919999999999995"/><path d="M 271.2 1030.4 L 328.8 1030.4 L 336.0 1064.96 C 408.0 1072.16, 444.0 1109.6, 452.64 1167.2 L 465.6 1268.0 L 134.4 1268.0 L 147.36 1167.2 C 156.0 1109.6, 192.0 1072.16, 264.0 1064.96 Z"/></g><g id="s13-p4-eyes" opacity="0"><circle cx="287.04" cy="981.44" r="3.5999999999999996" fill="#d8d2c2"/><circle cx="312.96" cy="981.44" r="3.5999999999999996" fill="#d8d2c2"/></g><g fill="#0b0a09"><ellipse cx="780" cy="980" rx="50.4" ry="61.919999999999995"/><path d="M 751.2 1030.4 L 808.8 1030.4 L 816.0 1064.96 C 888.0 1072.16, 924.0 1109.6, 932.64 1167.2 L 945.6 1268.0 L 614.4 1268.0 L 627.36 1167.2 C 636.0 1109.6, 672.0 1072.16, 744.0 1064.96 Z"/></g><g id="s13-p5-eyes" opacity="0"><circle cx="767.04" cy="981.44" r="3.5999999999999996" fill="#d8d2c2"/><circle cx="792.96" cy="981.44" r="3.5999999999999996" fill="#d8d2c2"/></g></svg>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s13-cam", { scale: 1.0 }, { scale: 1.15, duration: 7.07, ease: "sine.inOut", transformOrigin: "50% 45%" }, 0);
+      tl.to("#s13-p0-eyes", { opacity: 1, duration: 0.08 }, 1.18);
+      tl.to("#s13-p1-eyes", { opacity: 1, duration: 0.08 }, 1.18);
+      tl.to("#s13-p2-eyes", { opacity: 1, duration: 0.08 }, 1.18);
+      tl.to("#s13-p3-eyes", { opacity: 1, duration: 0.08 }, 1.18);
+      tl.to("#s13-p4-eyes", { opacity: 1, duration: 0.08 }, 1.18);
+      tl.to("#s13-p5-eyes", { opacity: 1, duration: 0.08 }, 1.18);
+      tl.fromTo("#s13-cam", { x: 0 }, { x: -10, duration: 0.05, yoyo: true, repeat: 3, ease: "none" }, 1.18);
+
+      tl.set({}, {}, 7.07);
+      window.__timelines["s13"] = tl;
+    })();
+  </script>
+</template>

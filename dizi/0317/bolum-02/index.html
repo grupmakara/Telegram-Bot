@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>03:17 · Bölüm 2 · Daire 7</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #120c09; }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="77.0" data-width="1080" data-height="1920">
+      <!-- Sahneler (tek şerit, arka arkaya) -->
+      <div id="clock2" data-composition-id="clock2" data-composition-src="compositions/clock2.html" data-start="0" data-duration="4.39" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="kere" data-composition-id="kere" data-composition-src="compositions/kere.html" data-start="4.39" data-duration="3.11" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="blanks" data-composition-id="blanks" data-composition-src="compositions/blanks.html" data-start="7.5" data-duration="7.25" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="door" data-composition-id="door" data-composition-src="compositions/door.html" data-start="14.75" data-duration="7.11" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="room" data-composition-id="room" data-composition-src="compositions/room.html" data-start="21.86" data-duration="10.58" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="radio2" data-composition-id="radio2" data-composition-src="compositions/radio2.html" data-start="32.44" data-duration="5.12" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="back" data-composition-id="back" data-composition-src="compositions/back.html" data-start="37.56" data-duration="6.65" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="list" data-composition-id="list" data-composition-src="compositions/list.html" data-start="44.21" data-duration="8.8" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="date" data-composition-id="date" data-composition-src="compositions/date.html" data-start="53.01" data-duration="6.97" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="born" data-composition-id="born" data-composition-src="compositions/born.html" data-start="59.98" data-duration="2.7" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="radioon" data-composition-id="radioon" data-composition-src="compositions/radioon.html" data-start="62.68" data-duration="7.22" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="hello" data-composition-id="hello" data-composition-src="compositions/hello.html" data-start="69.9" data-duration="3.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="endcard2" data-composition-id="endcard2" data-composition-src="compositions/endcard2.html" data-start="73.4" data-duration="3.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <!-- Analog parazit katmanı ve altyazılar -->
+      <div id="noise" data-composition-id="noise" data-composition-src="compositions/noise.html" data-start="0" data-duration="77.0" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index: 5"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="73.4" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index: 6"></div>
+
+      <!-- Ses: anlatıcı + radyodaki kadın sesi (Gemini TTS) -->
+      <audio id="vo" class="clip" src="assets/audio/anlatim.wav" data-start="0" data-duration="69.34" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-radio" class="clip" src="assets/audio/radyo-hosgeldin.wav" data-start="69.9" data-duration="3.3" data-track-index="10" data-volume="1"></audio>
+
+      <!-- Efektler -->
+      <audio id="fx-static-1" class="clip" src="assets/audio/static-burst-1.wav" data-start="6.08" data-duration="0.9" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="fx-whoosh" class="clip" src="assets/audio/whoosh-short.mp3" data-start="14.62" data-duration="0.57" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="fx-type" class="clip" src="assets/audio/typing.mp3" data-start="55.15" data-duration="1.54" data-track-index="11" data-volume="0.25"></audio>
+      <audio id="fx-on" class="clip" src="assets/audio/static-burst-1.wav" data-start="68.36" data-duration="0.9" data-track-index="11" data-volume="0.3"></audio>
+      <audio id="fx-end" class="clip" src="assets/audio/impact-bass-2.mp3" data-start="71.5" data-duration="2.59" data-track-index="12" data-volume="0.4"></audio>
+
+      <!-- Müzik: HeyGen müzik kataloğu (08ad1999, dizinin teması); sesin ~11 dB altında, kapanışta yükselir -->
+      <audio id="music" class="clip" src="assets/audio/muzik.wav" data-start="0" data-duration="77.0" data-track-index="13" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
