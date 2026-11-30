@@ -17,7 +17,7 @@ Yayın sırası: günde 3 bölüm (12:30, 18:00, 21:00). Story görselleri: `ciz
 | 7 | 80 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum07.mp4` |
 | 8 | 73 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum08.mp4` |
 | 9 | 65 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum09.mp4` |
-| 10 | 72 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum10.mp4` |
+| 10 | 59 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum10.mp4` |
 | 11 | 65 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum11.mp4` |
 | 12 | 69 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum12.mp4` |
 | 13 | 70 sn | Chatterbox (yeni sesler) | `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum13.mp4` |
@@ -101,7 +101,7 @@ Yayın sırası: günde 3 bölüm (12:30, 18:00, 21:00). Story görselleri: `ciz
 **Kısa başlık (Instagram):** Kapıcı tek soru sordu, yönetici dondu 😨
 **Açıklama:** Tek bir isim her şeyi değiştirdi… Devamı 11. bölümde!
 **Etiketler:** #bodrumkattakiadam #minidizi #animasyon #dizi #reels
-**Dosya:** `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum10.mp4` (72 sn)
+**Dosya:** `cizgi_dizi/cikti/bodrum_kattaki_adam/bolum10.mp4` (59 sn)
 
 ### 11. Bölüm
 **Başlık:** Ferit çatlağı büyütmek için gece matkapla geldi, kamera çaydanlığın içindeydi | Bodrum Kattaki Adam 11. Bölüm
