@@ -4,7 +4,8 @@ Her karakter referans/<karakter>.wav (VoxCPM2 ile tasarlanmış yapay Türkçe s
 böylece ses bölümden bölüme aynı kalır. Duygu, metnin başına eklenen İngilizce talimatla verilir;
 bağırma talimatları ölçülü karşılıklarına çevrilir.
 Kullanım: vox_uret.py bolum4 bolum5 ...   (çıktı ses6/, var olanlar atlanır; SEED_EK ile farklı tohum)
-DUZEN=1 (2. sezon varsayılanı): hızı karakter bandının çok dışında kalan replik 3 tohuma kadar denenir,
+Gerçekçi profil (2. sezon yeniden üretimi): DUZEN=0 CFG=1.6 ADIM=25 SES_DIR=ses7 (tempo/kompresör yok, yüksek kalite).
+DUZEN=1 (eski varsayılan): hızı karakter bandının çok dışında kalan replik 3 tohuma kadar denenir,
 en dengelisi seçilir ve duzen.py ile hız/seviye/tını düzenlenir. Ham çıktı ses_ham/ altında saklanır.
 """
 import importlib, os, re, subprocess, sys, time
@@ -80,7 +81,7 @@ for ep in sys.argv[1:]:
             torch.manual_seed(seed0 + d * 7919)
             wav = model.generate(text=f'({stil_yaz(style)}){clean}',
                                  reference_wav_path=os.path.join(REF, f'{who}.wav'),
-                                 cfg_value=2.0, inference_timesteps=10)
+                                 cfg_value=float(os.environ.get('CFG', '2.0')), inference_timesteps=int(os.environ.get('ADIM', '10')))
             # konuşma süresi (baş/son sessizlik hariç kaba ölçüm)
             import numpy as np
             a = np.abs(wav); ses = np.where(a > a.max() * 0.03)[0]
