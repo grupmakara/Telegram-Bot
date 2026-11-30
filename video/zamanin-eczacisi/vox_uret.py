@@ -20,6 +20,7 @@ REF = os.path.join(ROOT, 'referans')
 SAYI = {'1665': 'bin altı yüz altmış beş', '2026': 'iki bin yirmi altı'}
 sys.path.insert(0, ROOT)
 from duzen import duzenle, hece, hiz_bandi
+from vox_uret_stil import STYLE as ESKI_STIL  # Bölüm 1-3 duygu tarifleri
 DUZEN = os.environ.get('DUZEN', '1') == '1'
 HAM = os.path.join(ROOT, 'ses_ham')
 os.makedirs(HAM, exist_ok=True)
@@ -71,7 +72,7 @@ for ep in sys.argv[1:]:
         dst = os.path.join(OUT, fname)
         if os.path.exists(dst):
             continue
-        style = spec[5] if len(spec) > 5 else ''
+        style = (spec[5] if len(spec) > 5 else '') or ESKI_STIL.get(spec[0], '')
         clean = re.sub(r'\d+', sayi_yaz, text.replace('"', ''))
         seed0 = sum(map(ord, fname)) + int(os.environ.get('SEED_EK', '0'))
         t = time.time()
