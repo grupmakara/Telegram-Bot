@@ -211,3 +211,10 @@
 - `story-final-bolum8.mp4` · 1. Sezon Finali · ŞİMDİ YAYINDA
 - `story-final-bolum16.mp4` · 2. Sezon Finali · ŞİMDİ YAYINDA
 - `story-final-bolum24.mp4` · DİZİ FİNALİ · ŞİMDİ YAYINDA
+
+### 2. Sezon fragmanı · `zamanin-eczacisi-fragman-sezon2.mp4`
+**Başlık:** Bir Mühür. Bir Kitap. Bir Salgın. | Zamanın Eczacısı 2. Sezon Fragmanı
+
+**Açıklama:** Havan yeniden parladı... Elif ve Ayşe iki dünyada, tek havanla geri dönüyor! İlk bölümü kaçırmamak için şimdi takip et 🔔 Sizce havanı kim bıraktı?
+
+#ZamanınEczacısı #animasyon #ikincisezon #fragman #yakında
