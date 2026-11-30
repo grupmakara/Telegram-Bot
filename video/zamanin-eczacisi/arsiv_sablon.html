@@ -1,0 +1,142 @@
+<title>Zamanın Eczacısı Arşivi</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,800&display=swap">
+<style>
+/* Layout: dizinin kendi kimliği (koyu ceviz, altın, kına kırmızısı); sezon sezon bölüm kartları, üstte hızlı geçiş. */
+:root {
+  --bg: #F6F0E4; --panel: #FFFBF3; --fg: #2A1A10; --muted: #6E5A48; --line: #E3D6BF;
+  --gold: #9A6E1F; --red: #B2452E; --teal: #2F6F6B; --chip: #EFE4CF;
+  --display: "Cinzel", "Trajan Pro", Georgia, serif;
+  --body: "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #140D08; --panel: #1E140D; --fg: #F4EBD8; --muted: #BBA58A; --line: #3A2A1C;
+  --gold: #E8C987; --red: #D0583E; --teal: #5FA9A3; --chip: #2A1D13; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #140D08; --panel: #1E140D; --fg: #F4EBD8; --muted: #BBA58A; --line: #3A2A1C;
+  --gold: #E8C987; --red: #D0583E; --teal: #5FA9A3; --chip: #2A1D13; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px }
+.kap { max-width: 1120px; margin: 0 auto }
+header { padding-block: 36px 18px; display: grid; gap: 10px }
+.ust { font-family: var(--display); letter-spacing: .18em; font-size: 12px; color: var(--gold); text-transform: uppercase }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(30px, 6vw, 52px); line-height: 1.05; margin: 0; text-wrap: balance }
+.ozet { color: var(--muted); max-width: 62ch; margin: 0 }
+.sayac { display: flex; flex-wrap: wrap; gap: 8px; font-variant-numeric: tabular-nums }
+.sayac span { background: var(--chip); border-radius: 999px; padding: 4px 12px; font-weight: 700; font-size: 13px }
+nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px;
+  display: flex; gap: 8px; overflow-x: auto; border-bottom: 1px solid var(--line) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg) }
+nav a { white-space: nowrap; text-decoration: none; color: var(--fg); background: var(--chip); padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 13px }
+nav a:focus-visible, button:focus-visible, .btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+section { padding-top: 28px }
+h2 { font-family: var(--display); font-size: 22px; margin: 0 0 4px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap }
+h2 small { font-family: var(--body); font-size: 13px; color: var(--muted); font-weight: 600 }
+.uyari { background: var(--chip); border-left: 4px solid var(--teal); padding: 10px 14px; border-radius: 6px; margin: 10px 0 0; font-size: 14px }
+.izgara { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; margin-top: 14px }
+.kart { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: grid;
+  grid-template-columns: 84px minmax(0, 1fr); gap: 12px; align-items: start }
+.kart img { width: 84px; aspect-ratio: 9/16; object-fit: cover; border-radius: 8px; background: var(--chip); max-width: 100% }
+.ic { min-width: 0; display: grid; gap: 6px }
+.no { font-family: var(--display); font-size: 12px; letter-spacing: .12em; color: var(--gold); display: flex; gap: 8px; align-items: center; flex-wrap: wrap }
+.rozet { font-family: var(--body); letter-spacing: 0; font-size: 11px; font-weight: 800; color: #fff; background: var(--red); border-radius: 999px; padding: 1px 8px }
+.rozet.yeni { background: var(--teal) }
+.ad { font-family: var(--display); font-weight: 700; font-size: 18px; line-height: 1.15 }
+.yb { font-size: 13px; color: var(--muted); overflow-wrap: anywhere }
+.dugmeler { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px }
+.btn, button { font: 700 12.5px var(--body); border-radius: 8px; padding: 6px 10px; cursor: pointer; text-decoration: none; border: 1px solid var(--line); background: transparent; color: var(--fg) }
+.btn.ana { background: var(--red); border-color: var(--red); color: #fff }
+button.tamam { border-color: var(--teal); color: var(--teal) }
+.kucuk { font-size: 12px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap }
+.kucuk a { color: var(--muted) }
+.liste { columns: 2 260px; column-gap: 24px; margin-top: 12px; padding: 0; list-style: none }
+.liste li { break-inside: avoid; padding: 6px 0; border-bottom: 1px dashed var(--line) }
+.liste a { color: var(--fg); font-weight: 600 }
+footer { margin-top: 36px; color: var(--muted); font-size: 13px }
+footer a { color: var(--gold) }
+@media (prefers-reduced-motion: no-preference) { .kart { transition: border-color .15s } .kart:hover { border-color: var(--gold) } }
+</style>
+
+<div class="kap">
+  <header>
+    <div class="ust">Animasyon dizisi · Arşiv</div>
+    <h1>Zamanın Eczacısı</h1>
+    <p class="ozet">Bütün bölümler, fragmanlar, duyurular ve story'ler tek yerde. Video bağlantıları GitHub deposundaki dosyayı açar; "İndir" doğrudan dosyayı verir. Başlık ve açıklama düğmeleri metni panoya kopyalar.</p>
+    <div class="sayac" id="sayac"></div>
+  </header>
+  <nav aria-label="Bölümler">
+    <a href="#sezon1">1. Sezon</a><a href="#sezon2">2. Sezon</a><a href="#sezon3">Final Sezonu</a><a href="#ekler">Fragman ve duyurular</a><a href="#gorseller">Afişler</a>
+  </nav>
+  <main id="ana"></main>
+  <footer id="alt"></footer>
+</div>
+
+<script>
+const V = /*VERI*/null;
+const ana = document.getElementById('ana');
+const e = (t, c, h) => { const n = document.createElement(t); if (c) n.className = c; if (h != null) n.textContent = h; return n; };
+
+function kopyala(btn, metin) {
+  const bitti = () => { const eski = btn.textContent; btn.textContent = 'Kopyalandı'; btn.classList.add('tamam');
+    setTimeout(() => { btn.textContent = eski; btn.classList.remove('tamam'); }, 1400); };
+  try {
+    navigator.clipboard.writeText(metin).then(bitti, () => sec(metin, bitti));
+  } catch (_) { sec(metin, bitti); }
+}
+function sec(metin, bitti) {
+  const t = document.createElement('textarea'); t.value = metin; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+  document.body.appendChild(t); t.select(); try { document.execCommand('copy'); bitti(); } catch (_) {} t.remove();
+}
+
+function kart(b, ekMi) {
+  const k = e('article', 'kart');
+  const img = e('img'); img.alt = b.ad; img.loading = 'lazy'; if (b.kare) img.src = b.kare; k.appendChild(img);
+  const ic = e('div', 'ic');
+  const no = e('div', 'no', ekMi ? (b.sure || '') : `BÖLÜM ${b.no}${b.sure ? ' · ' + b.sure : ''}`);
+  if (b.final) no.appendChild(e('span', 'rozet', b.final));
+  if (b.yenileniyor) no.appendChild(e('span', 'rozet yeni', 'Yeni seslerle yenileniyor'));
+  ic.appendChild(no);
+  ic.appendChild(e('div', 'ad', b.ad));
+  if (b.baslik) ic.appendChild(e('div', 'yb', b.baslik));
+  const d = e('div', 'dugmeler');
+  const izle = e('a', 'btn ana', 'Videoyu aç'); izle.href = b.video; izle.target = '_blank'; izle.rel = 'noopener'; d.appendChild(izle);
+  const indir = e('a', 'btn', 'İndir'); indir.href = b.indir; indir.target = '_blank'; indir.rel = 'noopener'; d.appendChild(indir);
+  if (b.baslik) { const x = e('button', '', 'Başlığı kopyala'); x.type = 'button'; x.onclick = () => kopyala(x, b.baslik); d.appendChild(x); }
+  if (b.aciklama) { const x = e('button', '', 'Açıklamayı kopyala'); x.type = 'button'; x.onclick = () => kopyala(x, b.aciklama + '\n\n' + (b.etiket || '')); d.appendChild(x); }
+  ic.appendChild(d);
+  if (b.story || b.aksam) {
+    const kk = e('div', 'kucuk');
+    if (b.story) { const a = e('a', '', 'Story afişi'); a.href = b.story; a.target = '_blank'; a.rel = 'noopener'; kk.appendChild(a); }
+    if (b.aksam) { const a = e('a', '', '"Bu akşam" afişi'); a.href = b.aksam; a.target = '_blank'; a.rel = 'noopener'; kk.appendChild(a); }
+    ic.appendChild(kk);
+  }
+  k.appendChild(ic);
+  return k;
+}
+
+const SEZON = [['sezon1', '1. Sezon', 'Zamanın Eczacısı', 1, 8], ['sezon2', '2. Sezon', 'İki Dünya, Tek Havan', 9, 16], ['sezon3', 'Final Sezonu', "Lokman'ın Sırrı", 17, 24]];
+for (const [id, ad, alt, a, z] of SEZON) {
+  const s = e('section'); s.id = id;
+  const h = e('h2', '', ad); h.appendChild(e('small', '', `${alt} · Bölüm ${a}–${z}`)); s.appendChild(h);
+  const liste = V.bolumler.filter(b => b.no >= a && b.no <= z);
+  if (liste.some(b => b.yenileniyor)) s.appendChild(e('p', 'uyari', 'Bu sezon daha gerçekçi seslerle yeniden üretiliyor. Bağlantılar aynı kalır; yenilenen video hazır oldukça aynı adrese gelir.'));
+  const g = e('div', 'izgara'); liste.forEach(b => g.appendChild(kart(b))); s.appendChild(g); ana.appendChild(s);
+}
+const ek = e('section'); ek.id = 'ekler'; ek.appendChild(e('h2', '', 'Fragman ve duyurular'));
+const ge = e('div', 'izgara'); V.ekler.forEach(b => ge.appendChild(kart(b, true))); ek.appendChild(ge); ana.appendChild(ek);
+const gs = e('section'); gs.id = 'gorseller'; const gh = e('h2', '', 'Afişler'); gh.appendChild(e('small', '', 'gün duyuruları, final afişleri, akış posterleri')); gs.appendChild(gh);
+const ul = e('ul', 'liste'); V.gorseller.forEach(g => { const li = e('li'); const a = e('a', '', g.ad); a.href = g.link; a.target = '_blank'; a.rel = 'noopener'; li.appendChild(a); ul.appendChild(li); });
+gs.appendChild(ul); ana.appendChild(gs);
+const say = document.getElementById('sayac');
+[['24 bölüm'], ['3 sezon'], [V.ekler.length + ' ek video'], [V.gorseller.length + ' afiş']].forEach(([t]) => say.appendChild(e('span', '', t)));
+const alt = document.getElementById('alt');
+alt.append('Tüm dosyalar: ');
+const r = e('a', '', 'GitHub klasörü'); r.href = V.repo; r.target = '_blank'; r.rel = 'noopener'; alt.appendChild(r);
+alt.append(' · ');
+const p = e('a', '', 'Yayın planı'); p.href = V.plan; p.target = '_blank'; p.rel = 'noopener'; alt.appendChild(p);
+alt.append(' · ');
+const m = e('a', '', 'Tüm başlık ve açıklamalar'); m.href = V.metin; m.target = '_blank'; m.rel = 'noopener'; alt.appendChild(m);
+</script>
