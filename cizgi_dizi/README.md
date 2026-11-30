@@ -61,7 +61,7 @@ Her bölüm bir JSON senaryodan otomatik olarak 1080×1920 videoya dönüşür
 | 3 | 7 ✅ | Sandığı oğlunun odasında buldu, mektubu okuyunca elleri titredi | 12:30 |
 | 3 | 8 ✅ | Yeni güvenlik şirketi ilk gece kapıyı açık bıraktı, hırsızı kapıcı yakaladı | 18:00 |
 | 3 | 9 ✅ | Asansör tamircisi kapıcıyı görünce şapkasını çıkardı: "Karaca Bey?" | 21:00 |
-| 4 | 10 ✅ | Can annesine "Ben de bodruma taşınıyorum" dedi | 12:30 |
+| 4 | 10 ✅ | Kapıcı yöneticiye tek bir soru sordu: "Babanızın adı neydi?" | 12:30 |
 | 4 | 11 ✅ | Ferit çatlağı büyütmek için gece matkapla geldi, kamera çaydanlığın içindeydi | 18:00 |
 | 4 | 12 ✅ | "Kapıcı oy kullanamaz" dediler, tapu kaydı okununca salon sustu | 21:00 |
 | 5 | 13 ✅ | Selma'nın kocası yıllar sonra eve döndü, ilk sarıldığı kişi kapıcıydı | 12:30 |

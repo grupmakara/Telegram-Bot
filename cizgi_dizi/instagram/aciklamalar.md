@@ -44,8 +44,8 @@ Hırsızı kim gönderdi? Devamı 9. bölümde!
 Kara ailesinin oğlu kim? Devamı 10. bölümde!
 
 ## 10. Bölüm
-**Can evi terk ediyor 🏠**
-Kenan'ın babası kim? Devamı 11. bölümde!
+**Kapıcı tek soru sordu, yönetici dondu 😨**
+Tek bir isim her şeyi değiştirdi… Devamı 11. bölümde!
 
 ## 11. Bölüm
 **Çatlağı gece kim büyüttü? 📹**

@@ -67,9 +67,9 @@ Yayın planı: günde 3 bölüm — 12:30 / 18:00 / 21:00.
 
 ## 10. Bölüm (Gün 4, 12:30)
 
-**Instagram başlığı:** Can evi terk ediyor 🏠
-**Açıklama:** Kenan'ın babası kim? Devamı 11. bölümde!
-**YouTube başlığı:** Can annesine "Ben de bodruma taşınıyorum" dedi | Bodrum Kattaki Adam 10. Bölüm
+**Instagram başlığı:** Kapıcı tek soru sordu, yönetici dondu 😨
+**Açıklama:** Tek bir isim her şeyi değiştirdi… Devamı 11. bölümde!
+**YouTube başlığı:** Kapıcı yöneticiye tek bir soru sordu: "Babanızın adı neydi?" | Bodrum Kattaki Adam 10. Bölüm
 **Etiketler:** `#bodrumkattakiadam #minidizi #animasyon #dizi #reels`
 
 ## 11. Bölüm (Gün 4, 18:00)
