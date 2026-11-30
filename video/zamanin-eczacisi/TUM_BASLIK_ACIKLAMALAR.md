@@ -218,3 +218,10 @@
 **Açıklama:** Havan yeniden parladı... Elif ve Ayşe iki dünyada, tek havanla geri dönüyor! İlk bölümü kaçırmamak için şimdi takip et 🔔 Sizce havanı kim bıraktı?
 
 #ZamanınEczacısı #animasyon #ikincisezon #fragman #yakında
+
+### 3. Sezon (Final) fragmanı · `zamanin-eczacisi-fragman-sezon3.mp4`
+**Başlık:** Havan Yeni Birini Seçti | Zamanın Eczacısı Final Sezonu Fragmanı
+
+**Açıklama:** Kemal Bey'in torunu Deniz 1565'te başka birinin bedeninde uyanıyor. Bir usta, bir kara gemi, bir sır... ve bir seçim. Lokman'ın sırrını kaçırmamak için şimdi takip et 🔔 Sizce Lokman kim?
+
+#ZamanınEczacısı #animasyon #finalsezonu #fragman #yakında

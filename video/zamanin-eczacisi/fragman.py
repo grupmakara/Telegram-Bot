@@ -27,6 +27,24 @@ AYAR = {
             ('kesit', 15, 106.05, 3.0),       # Baba! Baba, beni duyuyor musun?
             ('kesit', 16, 75.6, 4.6),         # Yüz can. Havan açılıyor! (+ parlama)
         ]),
+    'sezon3': dict(
+        rozet='FİNAL SEZONU', cikti='cikti/zamanin-eczacisi-fragman-sezon3.mp4',
+        son=('ZAMANIN<br>ECZACISI', 'FİNAL SEZONU · YAKINDA', "Lokman'ın sırrını kaçırmamak için<br>şimdi takip et!"),
+        sira=[
+            ('kart', 'Havan yeni birini seçti...', '', 2.0),
+            ('kesit', 17, 54.05, 2.55),       # dokunuş + parlama
+            ('kesit', 17, 64.95, 2.0),        # Lokman mı? Ben Deniz'im!
+            ('kesit', 18, 27.85, 3.6),        # Bu parlak taş konuşuyor!
+            ('kart', 'Bir usta...', '', 1.4),
+            ('kesit', 19, 43.85, 2.7),        # Ve o yolcu hiç dönmedi.
+            ('kart', 'Bir kara gemi...', '', 1.4),
+            ('kesit', 20, 56.05, 3.0),        # Kırk gün bekletmek mi? Asla!
+            ('kart', 'Bir sır...', '', 1.4),
+            ('kesit', 21, 55.15, 3.4),        # Bu çizgiler... aynı el!
+            ('kart', 'Ve bir seçim...', '', 1.6),
+            ('kesit', 23, 91.2, 3.5),         # Ya dönersem... bu kitap hiç yazılmayacak.
+            ('kesit', 23, 105.5, 3.6),        # Sanırım ne yapmam gerektiğini biliyorum.
+        ]),
 }
 CSS = f'''
 @font-face {{ font-family: Cinzel; font-weight: 700; src: url({FONT}/cinzel-latin.woff2); unicode-range: U+0000-00FF, U+2010-2027; }}
