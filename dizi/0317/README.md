@@ -8,13 +8,15 @@ tamircidir. Bölüm 1'in sonunda radyo onun adını okumaya başlar ("Kere—") 
 | # | Ad | Süre | Durum |
 |---|----|------|-------|
 | 1 | Frekans | 65 sn | hazır (`bolum-01/`) |
-| 2 | (öneri) Daire 7 | ~60 sn | tamirci daireye gider; duvar saati 03:17'de durmuş, takvim Kasım 1985 |
+| 2 | Daire 7 | 77 sn | hazır (`bolum-02/`) — dairedeki ikinci radyoda 7 isimlik liste; 7. isim Kerem Aydın, tarih 24 Kasım 1985 (Kerem 1990'da doğdu); radyo gün ortasında açılır: "Hoş geldin, Kerem." |
+| 3 | (öneri) Babamın Adı | ~70 sn | Kerem listeyi kimin yazdığını arar; daktilonun izi onu kendi ailesine götürür |
 
 ## Dizinin değişmez kuralları (her bölümde aynı kalsın)
 - Açılış karesi: kırmızı LED **03:17** + tek cümlelik kanca. Bitiş: aynı LED + "BÖLÜM N · AD".
 - Renk: ceviz ağacı, kehribar kadran ışığı, tek vurgu rengi kırmızı (LED, damga, son kelime).
 - Yazı: Oswald (altyazı/başlık), Courier Prime (daktilo: isimler, delil etiketi).
-- Ses: anlatıcı Gemini TTS `Charon` (gergin, kısık); radyodaki kadın `Kore` + radyo filtresi; arka planda radyo paraziti.
+- Ses: anlatıcı Gemini TTS `Charon` (gergin, kısık, 1,1–1,15× hız); radyodaki kadın `Kore` + radyo filtresi.
+- Müzik: HeyGen kataloğu `08ad1999` (karanlık, gizemli piyano) dizinin teması; sesin ~11 dB altında, kapanışta yükselir. Sürekli parazit yok.
 - Her bölüm bir isimle / bir cümleyle yarıda kesilir.
 
 ## Yeni bölüm nasıl yapılır
