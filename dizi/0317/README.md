@@ -29,3 +29,19 @@ tamircidir. Bölüm 1'in sonunda radyo onun adını okumaya başlar ("Kere—") 
 1. Metni yaz, `kaynak/gemini-tts.py` ile seslendir.
 2. `hyperframes transcribe anlatim.wav --model small --language tr` ile kelime zamanlarını al.
 3. `bolum-01/` klasörünü kopyala, sahneleri yeni hikâyeye göre düzenle, `hyperframes check` → `hyperframes render`.
+
+
+## Sezon 2 · "Dinleyici"
+Sezon 1'in sonunda uygulamanın okuduğu isim izleyicinindi; Sezon 2 o ismin sahibini anlatır. Anlatıcı **Deniz** (Gemini `Kore`:
+Sezon 1'deki radyo kadın sesiyle aynı ses, 4. bölümdeki ters köşe bunun üstüne kurulu). Kerem `Charon`, Selim `Algenib`.
+
+| # | Ad | Süre | Durum |
+|---|----|------|-------|
+| 1 | Uygulama | ~72 sn | `s2-bolum-01/` — silinmeyen radyo uygulaması Deniz'in adını okur; Kerem'den mesaj |
+| 2 | Tamirci | ~56 sn | `s2-bolum-02/` — Kerem frekansı telefonlara taşımış; listede "Emre Kaya — Yeniden" |
+| 3 | Kule | ~41 sn | `s2-bolum-03/` — sinyal 1985'te kapatılan kuleden; mikrofonun başında Selim |
+| 4 | Okuyucu | ~50 sn | `s2-bolum-04/` — isimleri okuyan ses Deniz'in sesi; kasette yarının tarihi |
+| 5 | Son Okuyucu (final) | ~71 sn | `s2-bolum-05/` — Deniz frekansın adını okur; kasetteki çocuk: "88.88" |
+
+**Sezon 2 uzun video:** `sezon-2-youtube/` (aynı araçlar). Yeni sahne kurucuları: `ortak/kutuphane2.py`.
+**Sezon 3 kancası:** 88.88 frekansı ve kasetteki çocuk sesi.

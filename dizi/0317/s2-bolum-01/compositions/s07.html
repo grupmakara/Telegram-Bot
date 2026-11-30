@@ -1,0 +1,47 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s07-table { position:absolute; left:0; right:0; top:1150px; bottom:0; background:repeating-linear-gradient(91deg, rgba(0,0,0,.20) 0 2px, transparent 2px 19px),repeating-linear-gradient(89deg, rgba(255,214,160,.06) 0 1px, transparent 1px 47px),repeating-linear-gradient(90.5deg, rgba(0,0,0,.12) 0 9px, transparent 9px 83px),linear-gradient(180deg, #55331c 0%, #432714 55%, #351e0f 100%); filter:brightness(.35); }
+    #s07-phone { position:absolute; left:250px; top:300px; width:580px; height:1100px; border-radius:70px; background:#0c0c0d;
+      box-shadow: 0 40px 70px rgba(0,0,0,.55), inset 0 0 0 4px #2a2a2c; }
+    #s07-scr { position:absolute; left:26px; top:26px; right:26px; bottom:26px; border-radius:50px; overflow:hidden;
+      background: linear-gradient(180deg,#1c2430,#0d1117); }
+    #s07-scr .t { position:absolute; left:0; right:0; text-align:center; font-family:Oswald; color:#e8e2d4; }
+    #s07-g { background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.03) 0 18px, transparent 19px) 0 0 / 110px 110px,linear-gradient(180deg,#2a2e25,#1b1e18); }
+
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+
+    <div id="s07-cam" class="full">
+      <div id="s07-g" class="full"></div><div id="s07-table"></div>
+      <div id="s07-phone"><div id="s07-scr" data-layout-allow-overflow><div id="s07-home" class="full"><div style="position:absolute;left:60px;top:160px;width:92px;height:92px;border-radius:22px;background:#4a6b8a;opacity:.8"></div><div style="position:absolute;left:180px;top:160px;width:92px;height:92px;border-radius:22px;background:#6b8a4a;opacity:.8"></div><div style="position:absolute;left:300px;top:160px;width:92px;height:92px;border-radius:22px;background:#8a4a6b;opacity:.8"></div><div style="position:absolute;left:420px;top:160px;width:92px;height:92px;border-radius:22px;background:#8a7a4a;opacity:.8"></div><div style="position:absolute;left:60px;top:310px;width:92px;height:92px;border-radius:22px;background:#4a8a84;opacity:.8"></div><div id="s07-app" style="position:absolute;left:180px;top:310px;width:92px;height:92px;border-radius:22px;background:#ffb347;font-family:Oswald;font-weight:700;font-size:30px;line-height:92px;text-align:center;color:#2a1608">103</div><div style="position:absolute;left:300px;top:310px;width:92px;height:92px;border-radius:22px;background:#8a5a4a;opacity:.8"></div><div style="position:absolute;left:420px;top:310px;width:92px;height:92px;border-radius:22px;background:#5a6a6a;opacity:.8"></div><div style="position:absolute;left:60px;top:460px;width:92px;height:92px;border-radius:22px;background:#4a6b8a;opacity:.8"></div><div style="position:absolute;left:180px;top:460px;width:92px;height:92px;border-radius:22px;background:#6b8a4a;opacity:.8"></div><div style="position:absolute;left:300px;top:460px;width:92px;height:92px;border-radius:22px;background:#8a4a6b;opacity:.8"></div><div style="position:absolute;left:420px;top:460px;width:92px;height:92px;border-radius:22px;background:#8a7a4a;opacity:.8"></div><div style="position:absolute;left:60px;top:610px;width:92px;height:92px;border-radius:22px;background:#4a8a84;opacity:.8"></div><div style="position:absolute;left:180px;top:610px;width:92px;height:92px;border-radius:22px;background:#6a5a8a;opacity:.8"></div><div style="position:absolute;left:300px;top:610px;width:92px;height:92px;border-radius:22px;background:#8a5a4a;opacity:.8"></div><div style="position:absolute;left:420px;top:610px;width:92px;height:92px;border-radius:22px;background:#5a6a6a;opacity:.8"></div></div><div id="s07-off" class="full" style="background:#000;opacity:0"></div></div></div>
+      <div class="full" style="background: radial-gradient(ellipse at 50% 40%, transparent 35%, rgba(0,0,0,.6) 85%)"></div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-cam", { scale: 1.0 }, { scale: 1.08, duration: 12.41, ease: "sine.inOut", transformOrigin: "50% 40%" }, 0);
+      tl.fromTo("#s07-app", { rotation: -6 }, { rotation: 6, duration: .08, yoyo: true, repeat: 20, ease: "none" }, 0.2);
+      tl.to("#s07-app", { scale: 0, opacity: 0, duration: .25, ease: "power3.in" }, 1.86);
+      tl.set("#s07-off", { opacity: 1 }, 6.05); tl.set("#s07-off", { opacity: 0 }, 8.7);
+      tl.set("#s07-app", { scale: 1, opacity: 1, rotation: 0 }, 8.7);
+
+      tl.set({}, {}, 12.41);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

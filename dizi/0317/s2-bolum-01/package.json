@@ -1,0 +1,11 @@
+{
+  "name": "s2-bolum-01",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "hyperframes preview",
+    "check": "hyperframes check",
+    "render": "hyperframes render",
+    "publish": "hyperframes publish"
+  }
+}

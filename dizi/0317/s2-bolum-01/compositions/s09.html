@@ -1,0 +1,38 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s09-desk { background:repeating-linear-gradient(91deg, rgba(0,0,0,.20) 0 2px, transparent 2px 19px),repeating-linear-gradient(89deg, rgba(255,214,160,.06) 0 1px, transparent 1px 47px),repeating-linear-gradient(90.5deg, rgba(0,0,0,.12) 0 9px, transparent 9px 83px),linear-gradient(180deg, #55331c 0%, #432714 55%, #351e0f 100%); filter: brightness(.6); }
+    #s09-paper { position:absolute; left:120px; top:320px; width:740px; height:740px; background:#e4ddcb; box-shadow:0 30px 50px rgba(0,0,0,.55); transform: rotate(-2deg);
+      background-image: repeating-linear-gradient(180deg, transparent 0 46px, rgba(0,0,0,.04) 46px 48px); }
+    #s09-h { position:absolute; left:40px; right:40px; top:30px; font-family:Oswald; font-weight:700; font-size:66px; line-height:1.05; color:#1d1a17; }
+    #s09-s { position:absolute; left:40px; right:40px; top:650px; font-family:'Courier Prime'; font-weight:700; font-size:32px; color:#3a352d; }
+
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+
+    <div id="s09-desk" class="full"></div>
+    <div id="s09-cam" class="full"><div id="s09-paper"><div id="s09-h">DAİRE 7 DAVASINDA<br>TAMİRCİ KONUŞTU</div><svg width="440" height="380" viewBox="0 0 640 620" style="position:absolute;left:150px;top:250px;background:#bdb4a2"><g fill="#3a352d"><ellipse cx="320" cy="250" rx="80" ry="98"/><path d="M 270 330 L 370 330 L 382 380 C 490 392, 540 450, 560 540 L 580 620 L 60 620 L 80 540 C 100 450, 150 392, 258 380 Z"/></g></svg><div id="s09-s">Radyo tamircisi Kerem A. ifade verdi.</div></div></div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s09-cam", { scale: 1.0 }, { scale: 1.1, duration: 6.66, ease: "sine.inOut", transformOrigin: "50% 40%" }, 0);
+
+      tl.set({}, {}, 6.66);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

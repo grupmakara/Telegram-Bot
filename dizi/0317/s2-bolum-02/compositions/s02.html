@@ -1,0 +1,41 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s02-wall { background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.05), transparent 60%),repeating-radial-gradient(circle at 17% 33%, rgba(0,0,0,.035) 0 2px, transparent 2px 7px),linear-gradient(180deg, #2e2a25, #1b1916); }
+    #s02-shut { position:absolute; left:120px; top:640px; width:840px; height:820px; background: repeating-linear-gradient(180deg, #7b7f82 0 22px, #5d6164 22px 26px, #8a8e91 26px 28px); box-shadow: 0 0 0 16px #2a2724; }
+    #s02-sign { position:absolute; left:120px; top:440px; width:840px; height:150px; background:#2f4a46; box-shadow: 0 0 0 10px #1b2a28;
+      font-family:Oswald; font-weight:700; font-size:96px; line-height:150px; text-align:center; color:#e6d9b8; letter-spacing:.08em; }
+    #s02-lamp { position:absolute; left:-200px; top:-100px; width:1000px; height:1500px; background: radial-gradient(ellipse 420px 900px at 50% 0%, rgba(255,214,150,.22), transparent 75%); }
+    #s02-street { position:absolute; left:0; right:0; top:1460px; bottom:0; background: linear-gradient(180deg,#1d1b19,#0d0c0b); }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920" data-composition-variables='[{"id": "tabela", "type": "string", "label": "Tabela", "default": "RADYO TAMİR"}]'>
+
+    <div id="s02-cam" class="full">
+      <div id="s02-wall" class="full"></div><div id="s02-sign" data-var-text="tabela">RADYO TAMİR</div><div id="s02-shut"></div><div id="s02-street"></div><div id="s02-lamp"></div>
+      <div class="full" style="background: radial-gradient(ellipse at 50% 45%, transparent 35%, rgba(0,0,0,.6) 90%)"></div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-cam", { scale: 1 }, { scale: 1.1, duration: 2.68, ease: "sine.inOut", transformOrigin: "50% 40%" }, 0);
+
+      tl.set({}, {}, 2.68);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

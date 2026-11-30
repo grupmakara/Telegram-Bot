@@ -1,0 +1,53 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s07-table { position:absolute; left:0; right:0; top:1150px; bottom:0; background:repeating-linear-gradient(91deg, rgba(0,0,0,.20) 0 2px, transparent 2px 19px),repeating-linear-gradient(89deg, rgba(255,214,160,.06) 0 1px, transparent 1px 47px),repeating-linear-gradient(90.5deg, rgba(0,0,0,.12) 0 9px, transparent 9px 83px),linear-gradient(180deg, #55331c 0%, #432714 55%, #351e0f 100%); filter:brightness(.35); }
+    #s07-phone { position:absolute; left:250px; top:300px; width:580px; height:1100px; border-radius:70px; background:#0c0c0d;
+      box-shadow: 0 40px 70px rgba(0,0,0,.55), inset 0 0 0 4px #2a2a2c; }
+    #s07-scr { position:absolute; left:26px; top:26px; right:26px; bottom:26px; border-radius:50px; overflow:hidden;
+      background: linear-gradient(180deg,#1c2430,#0d1117); }
+    #s07-scr .t { position:absolute; left:0; right:0; text-align:center; font-family:Oswald; color:#e8e2d4; }
+    #s07-g { background: radial-gradient(circle at 50% 50%, rgba(255,255,255,.03) 0 18px, transparent 19px) 0 0 / 110px 110px,linear-gradient(180deg,#2a2e25,#1b1e18); }
+
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+
+    <div id="s07-cam" class="full">
+      <div id="s07-g" class="full"></div><div id="s07-table"></div>
+      <div id="s07-phone"><div id="s07-scr" data-layout-allow-overflow><div class="t" style="top:100px;font-weight:700;font-size:50px;color:#ffb347;letter-spacing:.06em">LİSTE · 103.17</div><div id="s07-r0" style="position:absolute;left:30px;right:30px;top:200px;height:70px;border-bottom:2px solid rgba(255,255,255,.08);font-family:'Courier Prime';font-weight:700;font-size:36px;line-height:70px;color:#e8e2d4;white-space:nowrap"><span style="color:#7c858f">1.</span> DENİZ YALIN<span id="s07-s0" style="float:right;font-family:Oswald;font-weight:700;font-size:34px;color:#ff3b2b"></span></div><div id="s07-r1" style="position:absolute;left:30px;right:30px;top:278px;height:70px;border-bottom:2px solid rgba(255,255,255,.08);font-family:'Courier Prime';font-weight:700;font-size:36px;line-height:70px;color:#e8e2d4;white-space:nowrap"><span style="color:#7c858f">2.</span> EMRE KAYA<span id="s07-s1" style="float:right;font-family:Oswald;font-weight:700;font-size:34px;color:#ff3b2b">YENİDEN</span></div><div id="s07-r2" style="position:absolute;left:30px;right:30px;top:356px;height:70px;border-bottom:2px solid rgba(255,255,255,.08);font-family:'Courier Prime';font-weight:700;font-size:36px;line-height:70px;color:#e8e2d4;white-space:nowrap"><span style="color:#7c858f">3.</span> — — — — —<span id="s07-s2" style="float:right;font-family:Oswald;font-weight:700;font-size:34px;color:#ff3b2b"></span></div><div id="s07-r3" style="position:absolute;left:30px;right:30px;top:434px;height:70px;border-bottom:2px solid rgba(255,255,255,.08);font-family:'Courier Prime';font-weight:700;font-size:36px;line-height:70px;color:#e8e2d4;white-space:nowrap"><span style="color:#7c858f">4.</span> — — — — —<span id="s07-s3" style="float:right;font-family:Oswald;font-weight:700;font-size:34px;color:#ff3b2b"></span></div><div id="s07-r4" style="position:absolute;left:30px;right:30px;top:512px;height:70px;border-bottom:2px solid rgba(255,255,255,.08);font-family:'Courier Prime';font-weight:700;font-size:36px;line-height:70px;color:#e8e2d4;white-space:nowrap"><span style="color:#7c858f">5.</span> — — — — —<span id="s07-s4" style="float:right;font-family:Oswald;font-weight:700;font-size:34px;color:#ff3b2b"></span></div><div id="s07-r5" style="position:absolute;left:30px;right:30px;top:590px;height:70px;border-bottom:2px solid rgba(255,255,255,.08);font-family:'Courier Prime';font-weight:700;font-size:36px;line-height:70px;color:#e8e2d4;white-space:nowrap"><span style="color:#7c858f">6.</span> — — — — —<span id="s07-s5" style="float:right;font-family:Oswald;font-weight:700;font-size:34px;color:#ff3b2b"></span></div><div id="s07-r6" style="position:absolute;left:30px;right:30px;top:668px;height:70px;border-bottom:2px solid rgba(255,255,255,.08);font-family:'Courier Prime';font-weight:700;font-size:36px;line-height:70px;color:#e8e2d4;white-space:nowrap"><span style="color:#7c858f">7.</span> — — — — —<span id="s07-s6" style="float:right;font-family:Oswald;font-weight:700;font-size:34px;color:#ff3b2b"></span></div></div></div>
+      <div class="full" style="background: radial-gradient(ellipse at 50% 40%, transparent 35%, rgba(0,0,0,.6) 85%)"></div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-cam", { scale: 1.0 }, { scale: 1.05, duration: 16.45, ease: "sine.inOut", transformOrigin: "50% 40%" }, 0);
+      tl.fromTo("#s07-r0", { opacity: 0 }, { opacity: 1, duration: .1 }, 3.98);
+      tl.fromTo("#s07-r1", { opacity: 0 }, { opacity: 1, duration: .1 }, 5.7);
+      tl.fromTo("#s07-r2", { opacity: 0 }, { opacity: 1, duration: .1 }, 2.56);
+      tl.fromTo("#s07-r3", { opacity: 0 }, { opacity: 1, duration: .1 }, 2.66);
+      tl.fromTo("#s07-r4", { opacity: 0 }, { opacity: 1, duration: .1 }, 2.76);
+      tl.fromTo("#s07-r5", { opacity: 0 }, { opacity: 1, duration: .1 }, 2.86);
+      tl.fromTo("#s07-r6", { opacity: 0 }, { opacity: 1, duration: .1 }, 2.96);
+      tl.to("#s07-r0", { color: "#ffb347", backgroundColor: "rgba(255,179,71,.10)", duration: .25 }, 4.33);
+      tl.to("#s07-r1", { color: "#ff6a5c", backgroundColor: "rgba(255,179,71,.10)", duration: .25 }, 8.23);
+
+      tl.set({}, {}, 16.45);
+      tl.fromTo("#s07-s1", { opacity: 0 }, { opacity: 1, duration: .2 }, 14.43);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,83 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #root { background: transparent; pointer-events: none; }
+    .cap { position:absolute; left:120px; width:660px; bottom:692px; text-align:center; }
+    .cap span { display:inline; font-family:Oswald; font-weight:700; font-size:62px; line-height:1.12; color:#f6f0e6;
+      background: rgba(12,8,6,.62); padding: 4px 18px; -webkit-box-decoration-break: clone; box-decoration-break: clone; border-radius: 10px; }
+    .cap.f span { color:#ffd38a; font-style: italic; }
+
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap-00" class="clip cap" data-start="0.1" data-duration="2.39"><span id="cap-00-t">Kerem'le uygulamanın kaynağını aradık.</span></div>
+    <div id="cap-01" class="clip cap" data-start="2.51" data-duration="1.43"><span id="cap-01-t">Hiçbir mağazada yoktu.</span></div>
+    <div id="cap-02" class="clip cap" data-start="3.96" data-duration="1.28"><span id="cap-02-t">Geliştiricisi yoktu.</span></div>
+    <div id="cap-03" class="clip cap" data-start="5.26" data-duration="3.36"><span id="cap-03-t">Sadece bir imza vardı: S. A.</span></div>
+    <div id="cap-04" class="clip cap" data-start="8.64" data-duration="1.27"><span id="cap-04-t">Sinyal, şehrin dışındaki</span></div>
+    <div id="cap-05" class="clip cap" data-start="9.93" data-duration="1.95"><span id="cap-05-t">eski bir radyo kulesinden geliyordu.</span></div>
+    <div id="cap-06" class="clip cap" data-start="11.9" data-duration="2.32"><span id="cap-06-t">Seksenlerde kapatılmış bir kule.</span></div>
+    <div id="cap-07" class="clip cap" data-start="14.24" data-duration="1.76"><span id="cap-07-t">Gece yarısı kuleye tırmandık.</span></div>
+    <div id="cap-08" class="clip cap" data-start="16.02" data-duration="1.9"><span id="cap-08-t">Verici odasının kapısı açıktı.</span></div>
+    <div id="cap-09" class="clip cap" data-start="17.94" data-duration="1.87"><span id="cap-09-t">Duvarda bir takvim asılıydı:</span></div>
+    <div id="cap-10" class="clip cap" data-start="19.83" data-duration="3.12"><span id="cap-10-t">24 Kasım 1985.</span></div>
+    <div id="cap-11" class="clip cap" data-start="22.97" data-duration="2.2"><span id="cap-11-t">Masadaki mikrofonun kırmızı ışığı yanıyordu.</span></div>
+    <div id="cap-12" class="clip cap" data-start="25.19" data-duration="1.37"><span id="cap-12-t">Yayın sürüyordu.</span></div>
+    <div id="cap-13" class="clip cap" data-start="26.58" data-duration="1.42"><span id="cap-13-t">Ve mikrofonun önünde,</span></div>
+    <div id="cap-14" class="clip cap" data-start="28.02" data-duration="2.73"><span id="cap-14-t">sırtı bize dönük bir adam oturuyordu.</span></div>
+    <div id="cap-15" class="clip cap" data-start="30.77" data-duration="1.4"><span id="cap-15-t">Kerem titreyen bir sesle</span></div>
+    <div id="cap-16" class="clip cap" data-start="32.19" data-duration="1.78"><span id="cap-16-t">tek bir kelime söyledi...</span></div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#cap-00-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 0.1);
+      tl.to("#cap-00-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 2.39);
+      tl.fromTo("#cap-01-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 2.51);
+      tl.to("#cap-01-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 3.84);
+      tl.fromTo("#cap-02-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 3.96);
+      tl.to("#cap-02-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 5.14);
+      tl.fromTo("#cap-03-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 5.26);
+      tl.to("#cap-03-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 8.52);
+      tl.fromTo("#cap-04-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 8.64);
+      tl.to("#cap-04-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 9.81);
+      tl.fromTo("#cap-05-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 9.93);
+      tl.to("#cap-05-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 11.78);
+      tl.fromTo("#cap-06-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 11.9);
+      tl.to("#cap-06-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 14.12);
+      tl.fromTo("#cap-07-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 14.24);
+      tl.to("#cap-07-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 15.9);
+      tl.fromTo("#cap-08-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 16.02);
+      tl.to("#cap-08-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 17.82);
+      tl.fromTo("#cap-09-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 17.94);
+      tl.to("#cap-09-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 19.71);
+      tl.fromTo("#cap-10-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 19.83);
+      tl.to("#cap-10-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 22.85);
+      tl.fromTo("#cap-11-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 22.97);
+      tl.to("#cap-11-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 25.07);
+      tl.fromTo("#cap-12-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 25.19);
+      tl.to("#cap-12-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 26.46);
+      tl.fromTo("#cap-13-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 26.58);
+      tl.to("#cap-13-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 27.9);
+      tl.fromTo("#cap-14-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 28.02);
+      tl.to("#cap-14-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 30.65);
+      tl.fromTo("#cap-15-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 30.77);
+      tl.to("#cap-15-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 32.07);
+      tl.fromTo("#cap-16-t", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "power2.out" }, 32.19);
+      tl.to("#cap-16-t", { opacity: 0, duration: 0.1, ease: "power2.in" }, 33.87);
+      tl.set({}, {}, 35.31);
+      window.__timelines["captions"] = tl;
+    })();
+  </script>
+</template>

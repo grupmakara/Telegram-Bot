@@ -1,0 +1,356 @@
+[
+  {
+    "text": "Adam",
+    "start": 0.26,
+    "end": 0.69,
+    "id": "w0"
+  },
+  {
+    "text": "yavaşça",
+    "start": 0.69,
+    "end": 1.85,
+    "id": "w1"
+  },
+  {
+    "text": "döndü.",
+    "start": 1.92,
+    "end": 2.85,
+    "id": "w2"
+  },
+  {
+    "text": "Yüzü,",
+    "start": 3.44,
+    "end": 4.72,
+    "id": "w3"
+  },
+  {
+    "text": "Kerem'in",
+    "start": 4.78,
+    "end": 5.41,
+    "id": "w4"
+  },
+  {
+    "text": "fotoğraftaki",
+    "start": 5.44,
+    "end": 6.52,
+    "id": "w5"
+  },
+  {
+    "text": "babasıydı.",
+    "start": 6.52,
+    "end": 7.42,
+    "id": "w6"
+  },
+  {
+    "text": "Bir",
+    "start": 7.42,
+    "end": 8.12,
+    "id": "w7"
+  },
+  {
+    "text": "gün",
+    "start": 8.12,
+    "end": 8.18,
+    "id": "w8"
+  },
+  {
+    "text": "bile",
+    "start": 8.18,
+    "end": 8.55,
+    "id": "w9"
+  },
+  {
+    "text": "yaşlanmamıştı.",
+    "start": 8.68,
+    "end": 10.41,
+    "id": "w10"
+  },
+  {
+    "text": "95'ten",
+    "start": 11.04,
+    "end": 11.46,
+    "id": "w11"
+  },
+  {
+    "text": "beri",
+    "start": 11.46,
+    "end": 11.91,
+    "id": "w12"
+  },
+  {
+    "text": "buradayım.",
+    "start": 12.12,
+    "end": 12.98,
+    "id": "w13"
+  },
+  {
+    "text": "Frekans",
+    "start": 13.42,
+    "end": 13.89,
+    "id": "w14"
+  },
+  {
+    "text": "bir",
+    "start": 13.89,
+    "end": 14.11,
+    "id": "w15"
+  },
+  {
+    "text": "ses",
+    "start": 14.49,
+    "end": 14.64,
+    "id": "w16"
+  },
+  {
+    "text": "ister.",
+    "start": 14.77,
+    "end": 15.39,
+    "id": "w17"
+  },
+  {
+    "text": "İsimleri",
+    "start": 15.92,
+    "end": 16.19,
+    "id": "w18"
+  },
+  {
+    "text": "okuyacak",
+    "start": 16.2,
+    "end": 16.63,
+    "id": "w19"
+  },
+  {
+    "text": "bir",
+    "start": 17.26,
+    "end": 17.28,
+    "id": "w20"
+  },
+  {
+    "text": "ses.",
+    "start": 17.28,
+    "end": 17.89,
+    "id": "w21"
+  },
+  {
+    "text": "Okuyan......lüsteye",
+    "start": 18.34,
+    "end": 20.71,
+    "id": "w22"
+  },
+  {
+    "text": "yazılmaz.",
+    "start": 20.79,
+    "end": 21.8,
+    "id": "w23"
+  },
+  {
+    "text": "Peki",
+    "start": 22.07,
+    "end": 22.43,
+    "id": "w24"
+  },
+  {
+    "text": "o",
+    "start": 22.43,
+    "end": 22.49,
+    "id": "w25"
+  },
+  {
+    "text": "kadın",
+    "start": 23.14,
+    "end": 23.37,
+    "id": "w26"
+  },
+  {
+    "text": "sesi......yıllardır",
+    "start": 23.37,
+    "end": 25.39,
+    "id": "w27"
+  },
+  {
+    "text": "isimleri",
+    "start": 25.55,
+    "end": 26.01,
+    "id": "w28"
+  },
+  {
+    "text": "okuyan",
+    "start": 26.01,
+    "end": 26.46,
+    "id": "w29"
+  },
+  {
+    "text": "ses",
+    "start": 26.46,
+    "end": 26.69,
+    "id": "w30"
+  },
+  {
+    "text": "kimin",
+    "start": 26.69,
+    "end": 27,
+    "id": "w31"
+  },
+  {
+    "text": "de?",
+    "start": 27.07,
+    "end": 27.56,
+    "id": "w32"
+  },
+  {
+    "text": "Hala",
+    "start": 27.56,
+    "end": 27.91,
+    "id": "w33"
+  },
+  {
+    "text": "anlamadın",
+    "start": 27.96,
+    "end": 28.75,
+    "id": "w34"
+  },
+  {
+    "text": "mı",
+    "start": 28.9,
+    "end": 28.93,
+    "id": "w35"
+  },
+  {
+    "text": "kızım?",
+    "start": 28.93,
+    "end": 29.69,
+    "id": "w36"
+  },
+  {
+    "text": "O",
+    "start": 29.69,
+    "end": 30.46,
+    "id": "w37"
+  },
+  {
+    "text": "ses......senin",
+    "start": 30.46,
+    "end": 33.04,
+    "id": "w38"
+  },
+  {
+    "text": "sesin.",
+    "start": 33.04,
+    "end": 33.96,
+    "id": "w39"
+  },
+  {
+    "text": "85'ten",
+    "start": 34.66,
+    "end": 35.11,
+    "id": "w40"
+  },
+  {
+    "text": "beri......her",
+    "start": 35.11,
+    "end": 37.22,
+    "id": "w41"
+  },
+  {
+    "text": "gece......sen",
+    "start": 37.22,
+    "end": 38.73,
+    "id": "w42"
+  },
+  {
+    "text": "okuyorsun.",
+    "start": 38.79,
+    "end": 39.7,
+    "id": "w43"
+  },
+  {
+    "text": "Mikrofonun",
+    "start": 39.91,
+    "end": 40.38,
+    "id": "w44"
+  },
+  {
+    "text": "yamındaki",
+    "start": 40.38,
+    "end": 41.04,
+    "id": "w45"
+  },
+  {
+    "text": "kayıt",
+    "start": 41.05,
+    "end": 41.39,
+    "id": "w46"
+  },
+  {
+    "text": "cihazına",
+    "start": 41.39,
+    "end": 41.95,
+    "id": "w47"
+  },
+  {
+    "text": "baktım.",
+    "start": 41.95,
+    "end": 42.47,
+    "id": "w48"
+  },
+  {
+    "text": "Kasetin",
+    "start": 42.96,
+    "end": 43.32,
+    "id": "w49"
+  },
+  {
+    "text": "üstünde",
+    "start": 43.32,
+    "end": 43.92,
+    "id": "w50"
+  },
+  {
+    "text": "benim",
+    "start": 44.05,
+    "end": 44.39,
+    "id": "w51"
+  },
+  {
+    "text": "el",
+    "start": 44.39,
+    "end": 44.55,
+    "id": "w52"
+  },
+  {
+    "text": "yazımla",
+    "start": 44.62,
+    "end": 45.18,
+    "id": "w53"
+  },
+  {
+    "text": "bir",
+    "start": 45.18,
+    "end": 45.42,
+    "id": "w54"
+  },
+  {
+    "text": "tarih",
+    "start": 45.42,
+    "end": 45.89,
+    "id": "w55"
+  },
+  {
+    "text": "vardı.",
+    "start": 45.89,
+    "end": 46.66,
+    "id": "w56"
+  },
+  {
+    "text": "Yarının",
+    "start": 46.92,
+    "end": 47.31,
+    "id": "w57"
+  },
+  {
+    "text": "tarihi.",
+    "start": 47.31,
+    "end": 48.16,
+    "id": "w58"
+  }
+]
