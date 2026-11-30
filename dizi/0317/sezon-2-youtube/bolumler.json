@@ -1,0 +1,37 @@
+[
+ {
+  "t": 0.0,
+  "zaman": "0:00",
+  "baslik": "Giriş"
+ },
+ {
+  "t": 5.0,
+  "zaman": "0:05",
+  "baslik": "Bölüm 1 · Uygulama"
+ },
+ {
+  "t": 80.01,
+  "zaman": "1:20",
+  "baslik": "Bölüm 2 · Tamirci"
+ },
+ {
+  "t": 138.3,
+  "zaman": "2:18",
+  "baslik": "Bölüm 3 · Kule"
+ },
+ {
+  "t": 179.73,
+  "zaman": "2:59",
+  "baslik": "Bölüm 4 · Okuyucu"
+ },
+ {
+  "t": 232.45,
+  "zaman": "3:52",
+  "baslik": "Bölüm 5 · Son Okuyucu"
+ },
+ {
+  "t": 305.56,
+  "zaman": "5:05",
+  "baslik": "Kapanış"
+ }
+]
