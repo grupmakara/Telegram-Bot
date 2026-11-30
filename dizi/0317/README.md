@@ -9,12 +9,18 @@ tamircidir. Bölüm 1'in sonunda radyo onun adını okumaya başlar ("Kere—") 
 |---|----|------|-------|
 | 1 | Frekans | 65 sn | hazır (`bolum-01/`) |
 | 2 | Daire 7 | 77 sn | hazır (`bolum-02/`) — dairedeki ikinci radyoda 7 isimlik liste; 7. isim Kerem Aydın, tarih 24 Kasım 1985 (Kerem 1990'da doğdu); radyo gün ortasında açılır: "Hoş geldin, Kerem." |
-| 3 | (öneri) Babamın Adı | ~70 sn | Kerem listeyi kimin yazdığını arar; daktilonun izi onu kendi ailesine götürür |
+| 3 | Babamın Adı | 80 sn | hazır (`bolum-03/`) — listedeki kırık "A" harfi babasının daktilosuna çıkar; sandıkta not: "103.17. Asla açma." |
+| 4 | 103.17 | 83 sn | hazır (`bolum-04/`) — radyodan babasının sesi; listeyi neden yazdığını anlatır; "Sıra sende, Kerem." |
+| 5 | Son Frekans (sezon finali) | 79 sn | hazır (`bolum-05/`) — iki radyo aynı frekansta; saat 40 yıl sonra 03:18; telefon uygulaması izleyicinin adını okur |
+
+**Sezon 1 uzun video (16:9):** `sezon-1-youtube/` — `python3 kaynak/cerceveleri-uret.py`, kareleri al, `python3 kaynak/birlestir.py`. Başlık/açıklamalar `sezon-1-youtube/YOUTUBE.md`.
+**Ortak sahne kütüphanesi:** `ortak/kutuphane.py` (saat, kadran, radyo, kâğıt, lambalar, oda, kapı, siluetler, telefon, kapanış) ve `ortak/ses.py`.
 
 ## Dizinin değişmez kuralları (her bölümde aynı kalsın)
 - Açılış karesi: kırmızı LED **03:17** + tek cümlelik kanca. Bitiş: aynı LED + "BÖLÜM N · AD".
 - Renk: ceviz ağacı, kehribar kadran ışığı, tek vurgu rengi kırmızı (LED, damga, son kelime).
 - Yazı: Oswald (altyazı/başlık), Courier Prime (daktilo: isimler, delil etiketi).
+- Baba sesi: Gemini TTS `Algenib` + radyo filtresi; altyazısı amber ve italik.
 - Ses: anlatıcı Gemini TTS `Charon` (gergin, kısık, 1,1–1,15× hız); radyodaki kadın `Kore` + radyo filtresi.
 - Müzik: HeyGen kataloğu `08ad1999` (karanlık, gizemli piyano) dizinin teması; sesin ~11 dB altında, kapanışta yükselir. Sürekli parazit yok.
 - Her bölüm bir isimle / bir cümleyle yarıda kesilir.

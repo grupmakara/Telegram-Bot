@@ -1,0 +1,50 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s06-floor { background: linear-gradient(180deg,#1c1815,#0d0b09); }
+    #s06-cone { position:absolute; inset:0; background: radial-gradient(ellipse 600px 700px at 50% 35%, rgba(255,214,150,.22), transparent 75%); }
+    #s06-box { position:absolute; left:120px; top:760px; width:840px; height:480px; background: repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 3px, transparent 3px 28px), linear-gradient(180deg,#5a3c24,#3d2716); box-shadow: 0 30px 50px rgba(0,0,0,.6); }
+    #s06-in { position:absolute; left:40px; top:30px; right:40px; height:300px; background:#140e09; overflow:hidden; }
+    #s06-lid { position:absolute; left:120px; top:620px; width:840px; height:160px; transform-origin: 50% 100%;
+      background: repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 3px, transparent 3px 28px), linear-gradient(180deg,#6a4a2e,#4b311d); box-shadow: 0 -6px 16px rgba(0,0,0,.4); }
+    .cnr { position:absolute; width:46px; height:46px; background:#8a7a5a; }
+
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+
+    <div id="s06-floor" class="full"></div>
+    <div id="s06-cam" class="full">
+      <div id="s06-box"><div id="s06-in">
+        <svg width="760" height="300" viewBox="0 0 760 300"><path d="M 120 40 L 640 40 L 690 300 L 70 300 Z" fill="#2f3b33"/><rect x="170" y="10" width="420" height="50" rx="25" fill="#121212"/>
+        <circle cx="170" cy="150" r="16" fill="#e6dcc3"/><circle cx="216" cy="150" r="16" fill="#e6dcc3"/><circle cx="262" cy="150" r="16" fill="#e6dcc3"/><circle cx="308" cy="150" r="16" fill="#e6dcc3"/><circle cx="354" cy="150" r="16" fill="#e6dcc3"/><circle cx="400" cy="150" r="16" fill="#e6dcc3"/><circle cx="446" cy="150" r="16" fill="#e6dcc3"/><circle cx="492" cy="150" r="16" fill="#e6dcc3"/><circle cx="538" cy="150" r="16" fill="#e6dcc3"/><circle cx="584" cy="150" r="16" fill="#e6dcc3"/><circle cx="170" cy="210" r="16" fill="#e6dcc3"/><circle cx="216" cy="210" r="16" fill="#e6dcc3"/><circle cx="262" cy="210" r="16" fill="#e6dcc3"/><circle cx="308" cy="210" r="16" fill="#e6dcc3"/><circle cx="354" cy="210" r="16" fill="#e6dcc3"/><circle cx="400" cy="210" r="16" fill="#e6dcc3"/><circle cx="446" cy="210" r="16" fill="#e6dcc3"/><circle cx="492" cy="210" r="16" fill="#e6dcc3"/><circle cx="538" cy="210" r="16" fill="#e6dcc3"/><circle cx="584" cy="210" r="16" fill="#e6dcc3"/></svg></div>
+        <div class="cnr" style="left:0;bottom:0"></div><div class="cnr" style="right:0;bottom:0"></div>
+      </div>
+      <div id="s06-lid"><div class="cnr" style="left:0;top:0"></div><div class="cnr" style="right:0;top:0"></div></div>
+      <div id="s06-cone"></div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s06-lid", { rotationX: 0, y: 0 }, { rotationX: 82, y: -20, duration: 1.4, ease: "power2.inOut", transformPerspective: 1400 }, 0.5);
+      tl.fromTo("#s06-cam", { scale: 1 }, { scale: 1.14, duration: 5.85, ease: "sine.inOut", transformOrigin: "50% 55%" }, 0);
+
+      tl.set({}, {}, 5.85);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

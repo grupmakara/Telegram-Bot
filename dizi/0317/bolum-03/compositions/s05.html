@@ -1,0 +1,48 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s05-wall { background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.05), transparent 60%),repeating-radial-gradient(circle at 17% 33%, rgba(0,0,0,.035) 0 2px, transparent 2px 7px),linear-gradient(180deg, #262420, #141311); }
+    #s05-floor { position:absolute; left:0; right:0; top:1290px; bottom:0; background: linear-gradient(180deg,#1a1714,#0c0b0a); }
+    #s05-cone { position:absolute; left:140px; top:380px; width:800px; height:1100px; background: radial-gradient(ellipse 380px 620px at 50% 0%, rgba(255,214,150,.35), transparent 75%); }
+
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+
+    <div id="s05-cam" class="full">
+      <div id="s05-wall" class="full"></div><div id="s05-floor"></div>
+      <svg class="full" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0"><rect x="40" y="1050" width="300" height="240" fill="#3a2a1c"/><rect x="60" y="840" width="260" height="210" fill="#4a3524"/><rect x="760" y="1000" width="280" height="290" fill="#3f2e1f"/><rect x="790" y="800" width="220" height="200" fill="#33261a"/>
+        <g id="s05-chest"><rect x="330" y="1080" width="420" height="230" rx="10" fill="#4f3420"/><rect x="330" y="1040" width="420" height="70" rx="14" fill="#5d3e27"/>
+        <rect x="330" y="1040" width="30" height="270" fill="#8a7a5a"/><rect x="720" y="1040" width="30" height="270" fill="#8a7a5a"/><rect x="520" y="1100" width="40" height="40" fill="#b09a5c"/></g>
+      </svg>
+      <div id="s05-swing" class="full">
+        <div id="s05-cone"></div>
+        <svg class="full" width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0"><line x1="540" y1="0" x2="540" y2="330" stroke="#111" stroke-width="5"/>
+          <ellipse cx="540" cy="370" rx="34" ry="46" fill="#ffe2a8"/><rect x="522" y="318" width="36" height="22" fill="#6b6b6b"/></svg>
+      </div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+
+      tl.fromTo("#s05-swing", { rotation: 5 }, { rotation: -5, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 2, transformOrigin: "540px 0px" }, 0);
+      tl.fromTo("#s05-cam", { scale: 1 }, { scale: 1.1, duration: 2.46, ease: "sine.inOut", transformOrigin: "50% 62%" }, 0);
+
+      tl.set({}, {}, 2.46);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

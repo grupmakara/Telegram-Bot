@@ -1,0 +1,54 @@
+<template>
+  <style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:block;src:url('assets/fonts/oswald-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:400;font-display:block;src:url('assets/fonts/courier-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Courier Prime';font-style:normal;font-weight:700;font-display:block;src:url('assets/fonts/courier-700-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:block;src:url('assets/fonts/caveat-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+    #root { position: absolute; inset: 0; overflow: hidden; background: #120c09; }
+    #root * { box-sizing: border-box; }
+    .shot { position: absolute; inset: 0; overflow: hidden; }
+    .full { position: absolute; inset: 0; }
+
+    #s05-wall { background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.05), transparent 60%),repeating-radial-gradient(circle at 17% 33%, rgba(0,0,0,.035) 0 2px, transparent 2px 7px),linear-gradient(180deg, #3b3f36, #2a2d26); }
+    #s05-frame { position:absolute; left:220px; top:330px; width:640px; height:1260px; background:#0b0806; box-shadow: 0 0 0 22px #3a2414, 0 30px 60px rgba(0,0,0,.45); }
+    #s05-door { position:absolute; left:0; top:0; width:640px; height:1260px; transform-origin: 0 50%;
+      background: repeating-linear-gradient(90deg, rgba(0,0,0,.16) 0 2px, transparent 2px 21px), linear-gradient(180deg,#5a3720,#3f2615); }
+    #s05-door .panel { position:absolute; left:70px; right:70px; border-radius:6px; box-shadow: inset 6px 6px 10px rgba(0,0,0,.45), inset -4px -4px 8px rgba(255,210,160,.08); }
+    #s05-plate { position:absolute; left:240px; top:130px; width:160px; height:120px; border-radius:50%;
+      background: radial-gradient(ellipse at 40% 30%, #f0d48a, #a07c2c 75%); box-shadow: 0 6px 10px rgba(0,0,0,.5);
+      font-family:Oswald; font-weight:700; font-size:92px; line-height:120px; text-align:center; color:#2b1d0c; }
+    #s05-knob { position:absolute; left:540px; top:640px; width:64px; height:64px; border-radius:50%;
+      background: radial-gradient(circle at 35% 30%, #f3d98f, #8a6a22 75%); box-shadow: 0 8px 12px rgba(0,0,0,.5); }
+    #s05-cam .tape { position:absolute; height:90px; background:#efc31a; color:#141210; overflow:hidden; white-space:nowrap;
+      font-family:Oswald; font-weight:700; font-size:46px; line-height:90px; letter-spacing:.04em; box-shadow: 0 10px 16px rgba(0,0,0,.35); }
+
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+
+    <div id="s05-cam" class="full">
+      <div id="s05-wall" class="full"></div>
+      <div id="s05-frame"><div id="s05-door">
+        <div class="panel" style="top:300px;height:380px"></div><div class="panel" style="top:760px;height:420px"></div>
+        <div id="s05-plate">7</div><div id="s05-knob"></div>
+      </div></div>
+      <div class="tape" data-layout-ignore style="left:-120px;top:900px;width:520px;transform:rotate(-13deg)">POLİS · GİRMEYİNİZ · POLİS · GİRMEYİNİZ · POLİS · GİRMEYİNİZ · POLİS · GİRMEYİNİZ · </div>
+      <div class="tape" data-layout-ignore style="left:780px;top:1180px;width:420px;transform:rotate(68deg)">POLİS · GİRMEYİNİZ · POLİS · GİRMEYİNİZ · POLİS · GİRMEYİNİZ · POLİS · GİRMEYİNİZ · </div>
+      <div class="full" style="background: radial-gradient(ellipse at 50% 40%, transparent 30%, rgba(0,0,0,.6) 85%)"></div>
+    </div>
+
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s05-cam", { scale: 1.0 }, { scale: 1.08, duration: 1.79, ease: "sine.inOut", transformOrigin: "50% 40%" }, 0);
+      tl.fromTo("#s05-door", { rotationY: 0 }, { rotationY: -26, duration: 1.4, ease: "power2.inOut", transformPerspective: 1600 }, 0.2);
+
+      tl.set({}, {}, 1.79);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>
