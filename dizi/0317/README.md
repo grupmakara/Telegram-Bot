@@ -12,6 +12,7 @@ tamircidir. Bölüm 1'in sonunda radyo onun adını okumaya başlar ("Kere—") 
 | 3 | Babamın Adı | 80 sn | hazır (`bolum-03/`) — listedeki kırık "A" harfi babasının daktilosuna çıkar; sandıkta not: "103.17. Asla açma." |
 | 4 | 103.17 | 83 sn | hazır (`bolum-04/`) — radyodan babasının sesi; listeyi neden yazdığını anlatır; "Sıra sende, Kerem." |
 | 5 | Son Frekans (sezon finali) | 79 sn | hazır (`bolum-05/`) — iki radyo aynı frekansta; saat 40 yıl sonra 03:18; telefon uygulaması izleyicinin adını okur |
+| 6 | Yetmiş Yedi (2. sezon açılışı) | ~49 sn anlatım | anlatım hazır (`bolum-06/kaynak/`) — VoxCPM2 anlatıcı, satır satır duygu; denizdeki iki radyo susmamış, 77 isimlik yeni liste; ilk isim Emre Kaya'nın kızı |
 
 **Sezon 1 uzun video (16:9):** `sezon-1-youtube/` — `python3 kaynak/cerceveleri-uret.py`, kareleri al, `python3 kaynak/birlestir.py`. Başlık/açıklamalar `sezon-1-youtube/YOUTUBE.md`.
 **Ortak sahne kütüphanesi:** `ortak/kutuphane.py` (saat, kadran, radyo, kâğıt, lambalar, oda, kapı, siluetler, telefon, kapanış) ve `ortak/ses.py`.
