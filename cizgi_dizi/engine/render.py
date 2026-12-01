@@ -141,7 +141,27 @@ def tr_upper(text):
     return text.replace("i", "İ").replace("ı", "I").upper()
 
 
+def level(a, target=0.08):
+    """Bring a spoken clip to a common loudness (RMS of its loud part), peak-limited."""
+    a = np.asarray(a, dtype=np.float32)
+    if not len(a):
+        return a
+    fr = a[: len(a) // 480 * 480].reshape(-1, 480)
+    e = np.sqrt(np.mean(fr ** 2, axis=1)) if len(fr) else np.array([0.0])
+    loud = e[e > 0.25 * e.max()] if e.max() > 0 else e
+    rms = float(np.sqrt(np.mean(loud ** 2))) if len(loud) else 0.0
+    if rms < 1e-5:
+        return a
+    a = a * (target / rms)
+    pk = float(np.abs(a).max())
+    return a * (0.95 / pk) if pk > 0.95 else a
+
+
 def line_audio(voice_dir, key, line, cast):
+    return level(_line_audio(voice_dir, key, line, cast))
+
+
+def _line_audio(voice_dir, key, line, cast):
     cb = voice_dir.parent / "cb" / voice_dir.name / f"{key}.wav"
     if cb.exists():  # Chatterbox Multilingual (engine/cb.py), MIT, commercial-safe
         return decode(cb)

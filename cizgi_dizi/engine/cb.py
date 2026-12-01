@@ -32,6 +32,20 @@ EXAGGERATION = {"angry": 0.8, "surprised": 0.75, "smug": 0.7, "worried": 0.65, "
                 "smile": 0.55, "neutral": 0.5}
 NARRATOR_EXAGGERATION = 0.6
 ACCEPT = 0.9
+MIN_VOICED = 0.8  # share of loud frames with a pitch; below this the take is whispered ("hışırtı")
+
+
+def voiced_ratio(path):
+    """Share of the clip's loud frames that are voiced. Chatterbox sometimes copies the breathiness
+    of a husky reference and returns a whisper that Whisper still transcribes but listeners hear
+    as hiss."""
+    import librosa
+    y, sr = librosa.load(str(path), sr=16000)
+    y = y[int(0.15 * sr):]
+    _, voiced, _ = librosa.pyin(y, fmin=65, fmax=450, sr=sr, frame_length=1024)
+    rms = librosa.feature.rms(y=y, frame_length=1024, hop_length=256)[0][: len(voiced)]
+    loud = rms > 0.25 * rms.max()
+    return float(np.mean(voiced[loud])) if loud.any() else 0.0
 
 
 def judge(text, heard, score):
@@ -105,12 +119,15 @@ def voice_episode(ep_path, force=False, fix=False):
         ex = NARRATOR_EXAGGERATION if ln["who"] == "anlatici" else EXAGGERATION.get(ln.get("mood", "neutral"), 0.5)
         cfg = 0.4 if ex >= 0.7 else 0.5
         best = None
-        for attempt in range(3):
+        for attempt in range(5):
             tmp = out_dir / f".try{attempt}.wav"
             save(model().generate(text, language_id="tr", audio_prompt_path=str(ref), exaggeration=ex,
                                   cfg_weight=cfg), tmp)
             score, heard, _ = check(tmp, text)
             score = judge(text, heard, score)
+            vr = voiced_ratio(tmp)
+            if vr < MIN_VOICED:
+                score = min(score, 0.5 * vr / MIN_VOICED)
             if best is None or score > best[0]:
                 best = (score, tmp, heard)
             if score >= ACCEPT:
