@@ -162,6 +162,9 @@ def line_audio(voice_dir, key, line, cast):
 
 
 def _line_audio(voice_dir, key, line, cast):
+    vx = voice_dir.parent / "vx" / voice_dir.name / f"{key}.wav"
+    if vx.exists():  # VoxCPM2 with described voices (engine/vx.py)
+        return decode(vx)
     cb = voice_dir.parent / "cb" / voice_dir.name / f"{key}.wav"
     if cb.exists():  # Chatterbox Multilingual (engine/cb.py), MIT, commercial-safe
         return decode(cb)

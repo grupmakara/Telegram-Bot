@@ -12,3 +12,6 @@ seslendirme/*/vox/*/.try*.wav
 seslendirme/*/cb/*/.try*.wav
 .cache/
 seslendirme/*/cb/*/.fix*.wav
+!seslendirme/*/vx/*/*.wav
+seslendirme/*/vx/*/.try*.wav
+diziler/*/sesler/.*.try*.wav
