@@ -17,3 +17,7 @@
 
 ## 03:17 dizisi
 - Projeler `dizi/0317/` altında; ortak sahne kütüphanesi `dizi/0317/ortak/`, dizi kuralları `dizi/0317/README.md`.
+
+## Seslendirme: Gemini TTS
+- Anlatım/diyalog sesleri `gemini-tts` komutuyla üretilir (`dizi/0317/ortak/gemini-tts.py`).
+- Oturum başında `command -v gemini-tts` yoksa: `ln -sf "$PWD/dizi/0317/ortak/gemini-tts.py" /usr/local/bin/gemini-tts`.

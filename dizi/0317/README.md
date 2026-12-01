@@ -14,6 +14,7 @@ tamircidir. Bölüm 1'in sonunda radyo onun adını okumaya başlar ("Kere—") 
 | 5 | Son Frekans (sezon finali) | 79 sn | hazır (`bolum-05/`) — iki radyo aynı frekansta; saat 40 yıl sonra 03:18; telefon uygulaması izleyicinin adını okur |
 
 **Sezon 1 uzun video (16:9):** `sezon-1-youtube/` — `python3 kaynak/cerceveleri-uret.py`, kareleri al, `python3 kaynak/birlestir.py`. Başlık/açıklamalar `sezon-1-youtube/YOUTUBE.md`.
+**Gemini TTS:** `ortak/gemini-tts.py` (global komut `gemini-tts`; kurulum: `ln -sf "$PWD/dizi/0317/ortak/gemini-tts.py" /usr/local/bin/gemini-tts`). Varsayılan model `gemini-3.8-flash-tts` (`GEMINI_TTS_MODEL` ile değişir); anahtar `GEMINI_API_KEY`, bulut oturumunda vekil sunucu ekler.
 **Ortak sahne kütüphanesi:** `ortak/kutuphane.py` (saat, kadran, radyo, kâğıt, lambalar, oda, kapı, siluetler, telefon, kapanış) ve `ortak/ses.py`.
 
 ## Dizinin değişmez kuralları (her bölümde aynı kalsın)
@@ -26,6 +27,6 @@ tamircidir. Bölüm 1'in sonunda radyo onun adını okumaya başlar ("Kere—") 
 - Her bölüm bir isimle / bir cümleyle yarıda kesilir.
 
 ## Yeni bölüm nasıl yapılır
-1. Metni yaz, `kaynak/gemini-tts.py` ile seslendir.
+1. Metni yaz, `gemini-tts` ile seslendir (ör. `gemini-tts -v Charon -s 1.1 -f anlatim.txt anlatim.wav`; `gemini-tts -h`).
 2. `hyperframes transcribe anlatim.wav --model small --language tr` ile kelime zamanlarını al.
 3. `bolum-01/` klasörünü kopyala, sahneleri yeni hikâyeye göre düzenle, `hyperframes check` → `hyperframes render`.
