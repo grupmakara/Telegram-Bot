@@ -21,6 +21,8 @@ SAYI = {'1665': 'bin altı yüz altmış beş', '2026': 'iki bin yirmi altı'}
 sys.path.insert(0, ROOT)
 from duzen import duzenle, hece, hiz_bandi
 from vox_uret_stil import STYLE as ESKI_STIL  # Bölüm 1-3 duygu tarifleri
+from karakter_tarif import TARIF  # TARIF=1: referans kopyalamadan, tarifle ses
+TARIF_MOD = os.environ.get('TARIF', '0') == '1'
 DUZEN = os.environ.get('DUZEN', '1') == '1'
 HAM = os.path.join(ROOT, 'ses_ham')
 os.makedirs(HAM, exist_ok=True)
@@ -79,10 +81,15 @@ for ep in sys.argv[1:]:
         alt, ust = hiz_bandi(who, style)
         en_iyi = None
         for d in range(3 if DUZEN else 1):
-            torch.manual_seed(seed0 + d * 7919)
-            wav = model.generate(text=f'({stil_yaz(style)}){clean}',
-                                 reference_wav_path=os.path.join(REF, f'{who}.wav'),
-                                 cfg_value=float(os.environ.get('CFG', '2.0')), inference_timesteps=int(os.environ.get('ADIM', '10')))
+            cfg = float(os.environ.get('CFG', '2.0')); adim = int(os.environ.get('ADIM', '10'))
+            if TARIF_MOD:
+                # karakter başına sabit tohum (ses tutarlılığı); doğrulama turları SEED_EK ile değiştirir
+                torch.manual_seed(sum(map(ord, who)) * 97 + int(os.environ.get('SEED_EK', '0')) + d * 7919)
+                wav = model.generate(text=f'({TARIF[who]}; {stil_yaz(style)}){clean}', cfg_value=cfg, inference_timesteps=adim)
+            else:
+                torch.manual_seed(seed0 + d * 7919)
+                wav = model.generate(text=f'({stil_yaz(style)}){clean}', reference_wav_path=os.path.join(REF, f'{who}.wav'),
+                                     cfg_value=cfg, inference_timesteps=adim)
             # konuşma süresi (baş/son sessizlik hariç kaba ölçüm)
             import numpy as np
             a = np.abs(wav); ses = np.where(a > a.max() * 0.03)[0]
