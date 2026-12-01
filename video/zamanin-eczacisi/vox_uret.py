@@ -21,7 +21,7 @@ SAYI = {'1665': 'bin altı yüz altmış beş', '2026': 'iki bin yirmi altı'}
 sys.path.insert(0, ROOT)
 from duzen import duzenle, hece, hiz_bandi
 from vox_uret_stil import STYLE as ESKI_STIL  # Bölüm 1-3 duygu tarifleri
-from karakter_tarif import TARIF  # TARIF=1: referans kopyalamadan, tarifle ses
+from karakter_tarif import TARIF, PERDE  # TARIF=1: referans kopyalamadan, tarifle ses
 TARIF_MOD = os.environ.get('TARIF', '0') == '1'
 DUZEN = os.environ.get('DUZEN', '1') == '1'
 HAM = os.path.join(ROOT, 'ses_ham')
@@ -83,9 +83,18 @@ for ep in sys.argv[1:]:
         for d in range(3 if DUZEN else 1):
             cfg = float(os.environ.get('CFG', '2.0')); adim = int(os.environ.get('ADIM', '10'))
             if TARIF_MOD:
-                # karakter başına sabit tohum (ses tutarlılığı); doğrulama turları SEED_EK ile değiştirir
-                torch.manual_seed(sum(map(ord, who)) * 97 + int(os.environ.get('SEED_EK', '0')) + d * 7919)
-                wav = model.generate(text=f'({TARIF[who]}; {stil_yaz(style)}){clean}', cfg_value=cfg, inference_timesteps=adim)
+                # karakter başına sabit tohum (ses tutarlılığı); perdesi karakterin aralığı dışına düşen
+                # deneme (ör. erkek karakterin kadın sesi) atılır, 6 tohuma kadar denenir
+                import librosa, numpy as np
+                lo, hi = PERDE.get(who, (60, 450))
+                for k in range(6):
+                    torch.manual_seed(sum(map(ord, who)) * 97 + int(os.environ.get('SEED_EK', '0')) + d * 7919 + k * 104729)
+                    wav = model.generate(text=f'({TARIF[who]}; {stil_yaz(style)}){clean}', cfg_value=cfg, inference_timesteps=adim)
+                    y16 = librosa.resample(np.asarray(wav, dtype=np.float32), orig_sr=sr, target_sr=16000)
+                    f0 = float(np.nanmedian(librosa.pyin(y16, fmin=60, fmax=450, sr=16000)[0]))
+                    if lo <= f0 <= hi:
+                        break
+                    print(f'  {fname}: perde {f0:.0f} Hz aralık dışı ({lo}-{hi}), yeniden', flush=True)
             else:
                 torch.manual_seed(seed0 + d * 7919)
                 wav = model.generate(text=f'({stil_yaz(style)}){clean}', reference_wav_path=os.path.join(REF, f'{who}.wav'),

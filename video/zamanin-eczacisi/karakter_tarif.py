@@ -23,3 +23,12 @@ TARIF = {
     'lokman': 'Young Turkish man about eighteen, soft sincere gentle tenor voice, calm apprentice',
     'hizir': 'Elderly Turkish man in his late seventies, slow deep gravelly wise voice, kind old master',
 }
+
+# Ses perdesi aralığı (Hz, repliğin ortanca perdesi). Tarif modunda aralık dışına düşen replik
+# (ör. erkek karakterin kadın sesiyle çıkması) atılır ve farklı tohumla yeniden üretilir.
+ERKEK, KADIN, COCUK = (80, 165), (165, 330), (200, 400)
+PERDE = {
+    'ayse': KADIN, 'ayseg': KADIN, 'fatma': KADIN, 'zehra': KADIN, 'leyla': COCUK, 'mehmet': COCUK,
+    'huseyin': ERKEK, 'hekim': ERKEK, 'kadi': ERKEK, 'riza': ERKEK, 'denizci': ERKEK, 'subasi': ERKEK,
+    'kemal': ERKEK, 'deniz': ERKEK, 'lokman': ERKEK, 'hizir': ERKEK, 'yusuf': (110, 260),
+}
