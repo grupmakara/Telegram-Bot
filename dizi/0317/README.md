@@ -21,11 +21,14 @@ tamircidir. Bölüm 1'in sonunda radyo onun adını okumaya başlar ("Kere—") 
 - Renk: ceviz ağacı, kehribar kadran ışığı, tek vurgu rengi kırmızı (LED, damga, son kelime).
 - Yazı: Oswald (altyazı/başlık), Courier Prime (daktilo: isimler, delil etiketi).
 - Baba sesi: Gemini TTS `Algenib` + radyo filtresi; altyazısı amber ve italik.
-- Ses: anlatıcı Gemini TTS `Charon` (gergin, kısık, 1,1–1,15× hız); radyodaki kadın `Kore` + radyo filtresi.
+- Ses: anlatıcı **VoxCPM2** (yerel, ücretsiz, Apache-2.0) tarifle tasarlanmış ses — "Orta yaşlı bir erkek, alçak, gergin ve
+  fısıltıya yakın bir ses"; her bölümde aynı kalsın diye `ortak/ses-referans/anlatici.wav` klonlanır
+  (`ortak/voxcpm-tts.py`). Bölüm 1–5 Gemini TTS `Charon` ile yapıldı. Radyodaki kadın `Kore` + radyo filtresi.
 - Müzik: HeyGen kataloğu `08ad1999` (karanlık, gizemli piyano) dizinin teması; sesin ~11 dB altında, kapanışta yükselir. Sürekli parazit yok.
 - Her bölüm bir isimle / bir cümleyle yarıda kesilir.
 
 ## Yeni bölüm nasıl yapılır
-1. Metni yaz, `kaynak/gemini-tts.py` ile seslendir.
+1. Metni yaz, anlatıcıyı seslendir: `/opt/voxcpm/bin/python ortak/voxcpm-tts.py metin.txt bolum-NN/kaynak/anlatim-ham.wav`
+   (isteğe bağlı `--stil "(daha yavaş, korkmuş)"`; CPU'da kısa bir cümle ~1 dk). Baba/radyo sesleri için `kaynak/gemini-tts.py`.
 2. `hyperframes transcribe anlatim.wav --model small --language tr` ile kelime zamanlarını al.
 3. `bolum-01/` klasörünü kopyala, sahneleri yeni hikâyeye göre düzenle, `hyperframes check` → `hyperframes render`.
