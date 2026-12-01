@@ -1,0 +1,49 @@
+diff --git a/marytts-languages/marytts-lang-de/build.gradle b/marytts-languages/marytts-lang-de/build.gradle
+index 66b0c14..88c8921 100644
+--- a/marytts-languages/marytts-lang-de/build.gradle
++++ b/marytts-languages/marytts-lang-de/build.gradle
+@@ -19,10 +19,10 @@ repositories {
+     exclusiveContent {
+         forRepository {
+             ivy {
+-                url 'http://opennlp.sourceforge.net'
++                url 'file:///opt/tts-models/opennlp'
+                 allowInsecureProtocol = true
+                 patternLayout {
+-                    artifact 'models-[revision]/[module].[ext]'
++                    artifact 'models-[revision]/[module]-[revision].[ext]'
+                 }
+                 metadataSources {
+                     artifact()
+diff --git a/marytts-languages/marytts-lang-en/build.gradle b/marytts-languages/marytts-lang-en/build.gradle
+index be67c96..b05f6be 100644
+--- a/marytts-languages/marytts-lang-en/build.gradle
++++ b/marytts-languages/marytts-lang-en/build.gradle
+@@ -19,10 +19,10 @@ repositories {
+     exclusiveContent {
+         forRepository {
+             ivy {
+-                url 'http://opennlp.sourceforge.net'
++                url 'file:///opt/tts-models/opennlp'
+                 allowInsecureProtocol = true
+                 patternLayout {
+-                    artifact 'models-[revision]/[module].[ext]'
++                    artifact 'models-[revision]/[module]-[revision].[ext]'
+                 }
+                 metadataSources {
+                     artifact()
+diff --git a/marytts-languages/marytts-lang-tr/component.yaml b/marytts-languages/marytts-lang-tr/component.yaml
+index ff10b50..028db66 100644
+--- a/marytts-languages/marytts-lang-tr/component.yaml
++++ b/marytts-languages/marytts-lang-tr/component.yaml
+@@ -3,9 +3,8 @@ locale: tr
+ 
+ # The Modules
+ modules.classes:
++- marytts.modules.JPhonemiser(tr.)
+ - marytts.modules.MinimalisticPosTagger(tr,tr.)
+-- marytts.modules.CARTDurationModeller(tr,tr.duration.,marytts.features.FeatureProcessorManager(tr))
+-- marytts.modules.CARTF0Modeller(tr,tr.f0.,marytts.features.FeatureProcessorManager(tr))
+ 
+ featuremanager.classes:
+ - marytts.features.FeatureProcessorManager(tr)
