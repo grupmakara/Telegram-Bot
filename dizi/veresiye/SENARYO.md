@@ -58,7 +58,7 @@
 | 30–38 | Tolga kızarır, 200 lira fırlatır. Para yere düşer | **TOLGA:** Al! Üstü kalsın! Başka borcum var mı? |
 | 38–43 | Nuri kalemi kulağından alır, durur. Müzik kesilir | **NURİ:** Kırk yedinci sayfaya bakma. |
 | 43–50 | Tolga hemen bakar. Parmak: 45… 46… **48**. Yırtık kenar. Arkada Erkan'ın eli cüzdanına gider | **TOLGA:** Kırk yedi yok! Kim yırttı? |
-| 50–56 | Nuri yakın plan, sakin | **NURİ:** Ben yırttım. Sen utanma diye. |
+| 50–56 | Nuri yakın plan, sakin. Rüzgâr defteri en başa çevirir, Nuri birinci sayfayı eliyle kapatır | **NURİ:** Ben yırttım. Sen utanma diye. |
 | 56–61 | Tolga defteri yine kovaya atar. Gülten'in sepeti iple iner, defteri kapıp çıkar | **TOLGA:** Yirmi dört saatin var! |
 | 61–69 | Arabada Tolga'nın telefonu: ANNEM | **ŞÜKRAN:** Nuri'nin dükkânına dokunma sakın. **TOLGA:** Niye? |
 | 69–73 | Tolga'nın donan yüzü. Tam sessizlik | **ŞÜKRAN:** Kırk yedinci sayfayı… okudun mu? |
